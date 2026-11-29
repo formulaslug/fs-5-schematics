@@ -640,7 +640,7 @@
 		)
 		(uuid "2cb22e20-c90a-482d-bf94-7d2cbac2952c")
 	)
-	(text "For red LED resistors:\n2.2V * 3 = 6.6\n12V - 6.6V = 5.4V\nAlso has a max current draw of 50 mA.\n5.4V / 0.036 amps = 150 ohms\n\nPower Dissipation:\nP = 5.4V * 0.036A = 0.1944W\n"
+	(text "For red LED resistors:\n2.2V * 3 = 6.6\n12V - 6.6V = 5.4V\nTest current of 50 mA\n5.4V / 0.036A = 150 ohms\n\nPower Dissipation:\nP = 5.4V * 0.036A = 0.1944W\n"
 		(exclude_from_sim no)
 		(at 154.178 65.278 0)
 		(effects
@@ -650,7 +650,7 @@
 		)
 		(uuid "50df4407-da2f-4b58-a151-81adc531fa7c")
 	)
-	(text "For amber LED resistors:\n2.15V * 4 = 8.6V\n12V - 8.6V = 3.4V\nAlso has a max current draw of 50 mA.\n3.4V/0.034 amps = 100 ohms\n\nPower Dissipation:\nP = 3.4 * 0.034A = 0.1156W"
+	(text "For amber LED resistors:\n2.1V * 4 = 8.4V\n12V - 8.4V = 3.6V\nTest current of 20 mA\n3.6V/0.012A = 300 ohms\nP = 3.6V * 0.012A = 0.0432W"
 		(exclude_from_sim no)
 		(at 163.322 105.918 0)
 		(effects
@@ -660,7 +660,7 @@
 		)
 		(uuid "70b4dd07-174c-410a-bff1-6aa07cd578af")
 	)
-	(text "Green LED resistor value calculations:\nLED forward voltage = 3.2V\n3.2 * 3 = 9.6V (3 in series)\nUsing Ohm's law,\n12V-9.6V = 2.4V\nThe LED's max current draw is 48 mA.\n2.4V / 0.048 amps = 50 ohms\n\nPower Dissipation:\nP = 2.4V * 0.048 = 0.1152W\n"
+	(text "Green LED resistor value calculations:\nLED forward voltage = 3.2V\n3.2 * 3 = 9.6V (3 in series)\nUsing Ohm's law,\n12V-9.6V = 2.4V\nTest current of 50 mA\n2.4V / 0.048A = 50 ohms\n\nPower Dissipation:\nP = 2.4V * 0.048 = 0.1152W\n"
 		(exclude_from_sim no)
 		(at 155.702 37.338 0)
 		(effects
@@ -1753,7 +1753,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 107.95 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1764,7 +1764,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 107.95 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1797,7 +1797,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 107.95 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1808,7 +1808,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 107.95 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1855,7 +1855,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "300"
 			(at 84.074 129.54 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1865,7 +1865,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 131.318 90)
 			(hide yes)
 			(show_name no)
@@ -1876,7 +1876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 83.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -1909,7 +1909,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM12J101CT/13569312"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805JT300R/1711975?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMADgCsCEGw4BVAX1YB5FAFkcaLAFceOEAQMcNACwC2WUyGuCO5SZPvW0AD2euxBALQ0CsiQvAb4RKQg8gyicUA"
 			(at 83.82 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -1920,7 +1920,7 @@
 				)
 			)
 		)
-		(property "MFG" "YAGEO"
+		(property "MFG" "Stackpole Electronics Inc"
 			(at 83.82 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -1942,7 +1942,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "311-100FRCT-ND"
+		(property "Digikey Part Number" "738-RMCF0805JT300RCT-ND"
 			(at 83.82 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -1953,7 +1953,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC1206FR-07100RL"
+		(property "Manufacturer Part Number" "RMCF0805JT300R"
 			(at 83.82 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -2022,7 +2022,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 96.52 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -2324,7 +2324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2357,7 +2357,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2368,7 +2368,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2379,7 +2379,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2390,7 +2390,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 107.95 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2437,7 +2437,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "300"
 			(at 84.074 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,7 +2447,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 93.218 90)
 			(hide yes)
 			(show_name no)
@@ -2458,7 +2458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 83.82 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2480,7 +2480,7 @@
 				)
 			)
 		)
-		(property "Digi PN" ""
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805JT300R/1711975?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMADgCsCEGw4BVAX1YB5FAFkcaLAFceOEAQMcNACwC2WUyGuCO5SZPvW0AD2euxBALQ0CsiQvAb4RKQg8gyicUA"
 			(at 83.82 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2491,7 +2491,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM12J101CT/13569312"
+		(property "MFG" "Stackpole Electronics Inc"
 			(at 83.82 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2502,7 +2502,7 @@
 				)
 			)
 		)
-		(property "MFG" "YAGEO"
+		(property "Digikey Part Number" "738-RMCF0805JT300RCT-ND"
 			(at 83.82 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2513,29 +2513,7 @@
 				)
 			)
 		)
-		(property "MFG PN" ""
-			(at 83.82 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" "311-100FRCT-ND"
-			(at 83.82 91.44 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "RC1206FR-07100RL"
+		(property "Manufacturer Part Number" "RMCF0805JT300R"
 			(at 83.82 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2604,7 +2582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2637,7 +2615,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2648,7 +2626,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2659,7 +2637,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2670,7 +2648,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 107.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -2772,7 +2750,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2783,7 +2761,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2794,7 +2772,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -2805,7 +2783,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 96.52 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3087,7 +3065,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 119.38 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3098,7 +3076,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 119.38 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3109,7 +3087,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 119.38 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3120,7 +3098,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 119.38 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3189,7 +3167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 107.95 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3346,7 +3324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 107.95 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3503,7 +3481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3536,7 +3514,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3547,7 +3525,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3558,7 +3536,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3569,7 +3547,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 119.38 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3638,7 +3616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 96.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3671,7 +3649,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 96.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3682,7 +3660,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 96.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3715,7 +3693,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 96.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3726,7 +3704,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 96.52 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3828,7 +3806,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 107.95 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3839,7 +3817,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 107.95 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3850,7 +3828,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 107.95 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3861,7 +3839,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 107.95 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3930,7 +3908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3963,7 +3941,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3974,7 +3952,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3985,7 +3963,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3996,7 +3974,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 107.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4188,7 +4166,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "300"
 			(at 84.074 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4198,7 +4176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 105.918 90)
 			(hide yes)
 			(show_name no)
@@ -4209,7 +4187,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 83.82 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4242,7 +4220,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM12J101CT/13569312"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805JT300R/1711975?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMADgCsCEGw4BVAX1YB5FAFkcaLAFceOEAQMcNACwC2WUyGuCO5SZPvW0AD2euxBALQ0CsiQvAb4RKQg8gyicUA"
 			(at 83.82 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -4253,7 +4231,7 @@
 				)
 			)
 		)
-		(property "MFG" "YAGEO"
+		(property "MFG" "Stackpole Electronics Inc"
 			(at 83.82 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -4275,7 +4253,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "311-100FRCT-ND"
+		(property "Digikey Part Number" "738-RMCF0805JT300RCT-ND"
 			(at 83.82 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -4286,8 +4264,30 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC1206FR-07100RL"
+		(property "Manufacturer Part Number" "RMCF0805JT300R"
 			(at 83.82 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 83.82 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 83.82 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4355,7 +4355,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4388,7 +4388,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4399,7 +4399,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4410,7 +4410,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4421,7 +4421,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 96.52 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4490,7 +4490,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4523,7 +4523,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +4534,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4545,7 +4545,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4556,7 +4556,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 96.52 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4625,7 +4625,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4658,7 +4658,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4669,7 +4669,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4680,7 +4680,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4691,7 +4691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4760,7 +4760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 96.52 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -4917,7 +4917,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4950,7 +4950,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4961,7 +4961,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4972,7 +4972,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -4983,7 +4983,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 130.81 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5085,7 +5085,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 119.38 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5096,7 +5096,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 119.38 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5107,7 +5107,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 119.38 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5118,7 +5118,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 119.38 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5187,7 +5187,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5220,7 +5220,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5231,7 +5231,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5242,7 +5242,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5253,7 +5253,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 130.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5300,7 +5300,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "300"
 			(at 84.074 116.84 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5310,7 +5310,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 83.82 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -5321,7 +5321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
+		(property "Datasheet" "https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf"
 			(at 83.82 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5354,7 +5354,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/cal-chip-electronics-inc/RM12J101CT/13569312"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/stackpole-electronics-inc/RMCF0805JT300R/1711975?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOcgJkpAF0CAHAFyhAGVWAnASwB2AcxABfAjQAMADgCsCEGw4BVAX1YB5FAFkcaLAFceOEAQMcNACwC2WUyGuCO5SZPvW0AD2euxBALQ0CsiQvAb4RKQg8gyicUA"
 			(at 83.82 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -5365,7 +5365,7 @@
 				)
 			)
 		)
-		(property "MFG" "YAGEO"
+		(property "MFG" "Stackpole Electronics Inc"
 			(at 83.82 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -5387,7 +5387,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "311-100FRCT-ND"
+		(property "Digikey Part Number" "738-RMCF0805JT300RCT-ND"
 			(at 83.82 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -5398,7 +5398,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "RC1206FR-07100RL"
+		(property "Manufacturer Part Number" "RMCF0805JT300R"
 			(at 83.82 116.84 90)
 			(hide yes)
 			(show_name no)
@@ -5467,7 +5467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 119.38 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -5624,7 +5624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5657,7 +5657,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5668,7 +5668,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5679,7 +5679,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5690,7 +5690,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 119.38 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5759,7 +5759,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 130.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5792,7 +5792,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 130.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5803,7 +5803,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 130.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5814,7 +5814,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 130.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5825,7 +5825,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 130.81 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5894,7 +5894,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5340/QLSP05RD.pdf"
+		(property "Datasheet" "https://look.ams-osram.com/m/2c07deab27dd9ab4/original/LS-E67F-01.pdf"
 			(at 119.38 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -6051,7 +6051,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 130.81 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6084,7 +6084,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 130.81 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6095,7 +6095,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 130.81 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6106,7 +6106,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 130.81 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6117,7 +6117,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 130.81 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6186,7 +6186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6219,7 +6219,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6230,7 +6230,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6241,7 +6241,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6252,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 96.52 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6499,7 +6499,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/150141GS73130/13584811"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LS-E67F-01-7A6C-68-G3R3-50-L/24390086?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9C1ahGggUkDDgLEyIABwwALDAAMzNp0g9%2BwsZJABaWonlR%2BAVxUlI5as3EX3c1lFptfSFpqCwA2WwEAEy5aXXDDLl5BURBCdgBPVlwuSOwUTyA"
 			(at 96.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6510,7 +6510,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "732-150141GS73130CT-ND"
+		(property "Digikey Part Number" "475-LSE67F.01-7A6C-68-G3R3-50-LTR-ND"
 			(at 96.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6543,7 +6543,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "LS E67F.01-7A6C-68-G3R3-50-L"
 			(at 96.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6554,7 +6554,7 @@
 				)
 			)
 		)
-		(property "MFG" "Würth Elektronik"
+		(property "MFG" "ams OSRAM AG"
 			(at 96.52 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6623,7 +6623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6656,7 +6656,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6667,7 +6667,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6678,7 +6678,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6689,7 +6689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LA E67F-BADB-24-3A5A-50-R18"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 119.38 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6758,7 +6758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://look.ams-osram.com/m/271e0453f65c71c7/original/LA-E67F.pdf"
+		(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5880/BDBNA000000S00.pdf"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6791,7 +6791,7 @@
 				)
 			)
 		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/ams-osram-ag/LA-E67F-BADB-24-3A5A-50-R18/13624961"
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/nextgen-components/BDBNA000000S00/22258477?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMYMATABzUgC6hADgC5QgDKbATgJYA7AOYgAvoQCskiNBApIGHAWJkQtGABYYABiasOkbnyGiJIALQM5CvgFcVJSOUlMx513JZQYrb5GpJcwA2RBB%2BABNOAE5g6JADTh4BEQSQNgBPFlxOdGwUdyA"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6802,7 +6802,7 @@
 				)
 			)
 		)
-		(property "MFG" "ams OSRAM AG"
+		(property "MFG" "NextGen Components"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6813,7 +6813,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "475-LAE67F-BADB-24-3A5A-50-R18CT-ND"
+		(property "Digikey Part Number" "3372-BDBNA000000S00TR-ND"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6824,7 +6824,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "QLSP05RD"
+		(property "Manufacturer Part Number" "BDBNA000000S00"
 			(at 107.95 91.44 0)
 			(hide yes)
 			(show_name no)
