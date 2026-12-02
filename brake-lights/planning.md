@@ -20,3 +20,5 @@ GR JTLPS1.23-G7H4-45-1-150-R33
 - 74 lm/W
 - https://jlcpcb.com/partdetail/C17189008 Also on JLC, which is where the flexible PCB is ordered
 
+Latest connection comment:
+- Brake light is low side switched from VCU right now, so just need to give a positive and negative connection and appropriate constant current circuit or series resistors
