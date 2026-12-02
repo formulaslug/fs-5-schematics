@@ -1663,7 +1663,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector_Generic:Conn_01x02"
+		(symbol "Connector_Generic:Conn_01x04"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -1674,7 +1674,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 2.54 0)
+				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1683,8 +1683,8 @@
 					)
 				)
 			)
-			(property "Value" "Conn_01x02"
-				(at 0 -5.08 0)
+			(property "Value" "Conn_01x04"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1715,7 +1715,7 @@
 					)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1748,16 +1748,27 @@
 					)
 				)
 			)
-			(symbol "Conn_01x02_1_1"
+			(symbol "Conn_01x04_1_1"
 				(rectangle
-					(start -1.27 1.27)
-					(end 1.27 -3.81)
+					(start -1.27 3.81)
+					(end 1.27 -6.35)
 					(stroke
 						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(rectangle
@@ -1782,8 +1793,19 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(pin passive line
-					(at -5.08 0 0)
+					(at -5.08 2.54 0)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -1801,7 +1823,7 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -2.54 0)
+					(at -5.08 0 0)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -1811,6 +1833,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6781,7 +6839,7 @@
 	)
 	(text "15.2 Startup Second Delay\n"
 		(exclude_from_sim no)
-		(at 163.83 179.07 0)
+		(at 149.86 190.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6811,7 +6869,7 @@
 	)
 	(text "IMD Delay\n"
 		(exclude_from_sim no)
-		(at 280.67 138.43 0)
+		(at 266.7 149.86 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -6821,7 +6879,7 @@
 	)
 	(text "BMS NO Relay\n\n"
 		(exclude_from_sim no)
-		(at 182.88 48.26 0)
+		(at 190.5 46.736 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6831,7 +6889,7 @@
 	)
 	(text "Relay Driver Contains internal resistors\n"
 		(exclude_from_sim no)
-		(at 349.25 147.32 0)
+		(at 328.93 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6850,13 +6908,7 @@
 		(uuid "eac79d06-3220-47b1-9dac-af398713c962")
 	)
 	(junction
-		(at 279.4 158.75)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "00e660d7-093e-4c73-9d28-bdadb8af8c25")
-	)
-	(junction
-		(at 153.67 156.21)
+		(at 139.7 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "03b15ee8-faf6-4f00-b650-e4d1b3312f18")
@@ -6874,31 +6926,31 @@
 		(uuid "0f8ac02b-a584-4ced-b289-f46cebcbbf7c")
 	)
 	(junction
-		(at 97.79 90.17)
+		(at 114.3 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1b6b03b5-2c98-4e83-835d-0899fae86d8c")
+		(uuid "3313ed31-5c1f-45c1-a441-cb8fcd813b22")
 	)
 	(junction
-		(at 217.17 158.75)
+		(at 203.2 170.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4a3c17dd-5747-43b6-b4d8-892fd5143940")
 	)
 	(junction
-		(at 293.37 140.97)
+		(at 279.4 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4f138c9a-0a34-4b37-98ed-5b967631241e")
 	)
 	(junction
-		(at 166.37 156.21)
+		(at 152.4 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a27f02a-2130-4e59-ac86-c9b82e21dc12")
 	)
 	(junction
-		(at 271.78 140.97)
+		(at 257.81 152.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5dc33ffb-6f77-4568-a9c3-7db6e80ac79c")
@@ -6916,19 +6968,13 @@
 		(uuid "706c70c9-0552-4941-a42a-4d3f790dac8a")
 	)
 	(junction
-		(at 114.3 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "71e76d00-bafe-424e-b342-d7354cf0d5b3")
-	)
-	(junction
-		(at 195.58 134.62)
+		(at 181.61 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "72314bce-75df-49ac-a31d-489715c74254")
 	)
 	(junction
-		(at 161.29 156.21)
+		(at 147.32 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "74eb3f21-286f-4cb7-a7c3-5873e9f935c7")
@@ -6946,22 +6992,16 @@
 		(uuid "9893b2c5-8af7-4b3f-bb6a-4d03638c2d9c")
 	)
 	(junction
-		(at 256.54 156.21)
+		(at 246.38 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b10ae484-07bb-4cfb-9c45-1145fc093695")
 	)
 	(junction
-		(at 171.45 161.29)
+		(at 157.48 172.72)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbc66435-f214-4027-bd39-5bfcaf97c2e7")
-	)
-	(junction
-		(at 125.73 90.17)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bdfb2a7f-33ea-4c9b-995a-c46d367c38ae")
 	)
 	(junction
 		(at 198.12 77.47)
@@ -6976,19 +7016,19 @@
 		(uuid "c40d09ff-de9e-4083-a519-a0b2db4a514c")
 	)
 	(junction
-		(at 325.12 73.66)
+		(at 325.12 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cb5da05b-35ab-4430-8a82-fbaf194d4868")
 	)
 	(junction
-		(at 251.46 156.21)
+		(at 237.49 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc2d8e34-9422-491e-ba14-dace29d01672")
 	)
 	(junction
-		(at 248.92 156.21)
+		(at 234.95 167.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc44d355-2e33-4c72-8509-c5a05f6ea1ab")
@@ -7018,42 +7058,148 @@
 		(uuid "e69d1f8b-2c8a-45cb-875c-4b3cd1bf07d6")
 	)
 	(junction
+		(at 130.81 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef951a55-f6b9-4d97-b4c1-a67c8c23c676")
+	)
+	(junction
 		(at 95.25 240.03)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f191ce07-fef9-4a9c-8fe1-df37c335e97f")
 	)
 	(no_connect
-		(at 170.18 53.34)
+		(at 110.49 48.26)
+		(uuid "055a0228-e84a-488c-a3ca-a574241a8de5")
+	)
+	(no_connect
+		(at 78.74 45.72)
+		(uuid "07f7139f-1547-4b68-99c1-78e8bbdd61ca")
+	)
+	(no_connect
+		(at 88.9 43.18)
+		(uuid "15f929d0-8ef9-41b7-bd08-d8080ba3d744")
+	)
+	(no_connect
+		(at 63.5 43.18)
+		(uuid "16dcd2e1-c29b-4c38-9dd9-a8756d6c36e3")
+	)
+	(no_connect
+		(at 213.36 83.82)
+		(uuid "19ceea6a-ed9a-4d0e-8fa6-72c0796e3fa7")
+	)
+	(no_connect
+		(at 198.12 91.44)
+		(uuid "1b5afffa-01cb-44c1-ab22-5836dafc32ba")
+	)
+	(no_connect
+		(at 171.45 53.34)
 		(uuid "1e88b21c-042d-4e25-9004-4c679cdb3413")
 	)
 	(no_connect
-		(at 185.42 53.34)
+		(at 110.49 133.35)
+		(uuid "2e96d9fd-c4fc-43f6-9665-9871754f43b2")
+	)
+	(no_connect
+		(at 186.69 53.34)
 		(uuid "3c28b7ac-2bc8-4b91-ae26-6b903192dea5")
 	)
 	(no_connect
-		(at 287.02 97.79)
+		(at 300.99 190.5)
+		(uuid "40d81bd2-5d58-451b-bb5b-dc358acc0b66")
+	)
+	(no_connect
+		(at 110.49 43.18)
+		(uuid "466260c5-394b-4e59-a175-2d0b97e06247")
+	)
+	(no_connect
+		(at 285.75 182.88)
+		(uuid "4b7313ee-63e0-4301-9acf-5df741f6dc7c")
+	)
+	(no_connect
+		(at 125.73 45.72)
+		(uuid "4c08064c-c738-47ba-8e36-89b5295346c7")
+	)
+	(no_connect
+		(at 111.76 161.29)
+		(uuid "592f118f-b50a-4d9f-80b3-1a2a9f67747b")
+	)
+	(no_connect
+		(at 63.5 48.26)
+		(uuid "611693dd-372c-44bb-8217-c29b1293baee")
+	)
+	(no_connect
+		(at 281.94 82.55)
 		(uuid "655540bf-42df-4c44-8c42-e9be99b6b8f1")
 	)
 	(no_connect
-		(at 182.88 68.58)
+		(at 184.15 68.58)
 		(uuid "65ca4d09-7aba-4cfd-8c67-a233fa2f3dca")
 	)
 	(no_connect
-		(at 287.02 87.63)
+		(at 213.36 99.06)
+		(uuid "6cfa6465-84cd-4748-bb2e-f20d64c7953b")
+	)
+	(no_connect
+		(at 96.52 161.29)
+		(uuid "6fddc45e-dfd9-4f1e-85d9-ce3400ca65bd")
+	)
+	(no_connect
+		(at 95.25 119.38)
+		(uuid "71fd7b50-b361-4e94-835d-81708ba808b9")
+	)
+	(no_connect
+		(at 363.22 85.09)
+		(uuid "75cf50a9-22b0-44eb-b6c8-8c0a7d1829f9")
+	)
+	(no_connect
+		(at 95.25 147.32)
+		(uuid "8995e08d-afa2-4243-81c3-b92d0bc9fd65")
+	)
+	(no_connect
+		(at 281.94 72.39)
 		(uuid "991e8703-07a0-41ba-81d5-69c76162ec0c")
 	)
 	(no_connect
-		(at 180.34 53.34)
+		(at 88.9 48.26)
+		(uuid "a0e4ae48-9010-47a6-b9ef-b282a2947c75")
+	)
+	(no_connect
+		(at 181.61 53.34)
 		(uuid "a30e5129-ced0-4434-b119-a30d096643a0")
 	)
 	(no_connect
-		(at 302.26 85.09)
+		(at 104.14 45.72)
+		(uuid "a6b04d42-3815-4e5b-9b78-5d02f8e08b62")
+	)
+	(no_connect
+		(at 95.25 133.35)
+		(uuid "a781cfb1-19b3-484f-8738-297605828454")
+	)
+	(no_connect
+		(at 300.99 175.26)
+		(uuid "af50b252-3edb-499d-9ebf-77e973bb4184")
+	)
+	(no_connect
+		(at 110.49 119.38)
+		(uuid "b11b55f3-8ef8-4210-ad6d-a76a359132e4")
+	)
+	(no_connect
+		(at 297.18 69.85)
 		(uuid "cf6bcad6-ecc9-4e65-bc75-e483cb3f78be")
 	)
 	(no_connect
-		(at 287.02 82.55)
+		(at 110.49 147.32)
+		(uuid "f12b2539-6eb7-4f22-b6d8-f3c7c67e1efb")
+	)
+	(no_connect
+		(at 281.94 67.31)
 		(uuid "fa5b122a-897d-4cfd-b0dc-7507a6db26f1")
+	)
+	(no_connect
+		(at 360.68 85.09)
+		(uuid "fb191cbc-119e-434e-a6e8-9e3a8a2baaf3")
 	)
 	(wire
 		(pts
@@ -7077,7 +7223,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 156.21) (xy 166.37 156.21)
+			(xy 147.32 167.64) (xy 152.4 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7087,7 +7233,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 161.29) (xy 171.45 163.83)
+			(xy 157.48 172.72) (xy 157.48 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7107,7 +7253,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 147.32) (xy 153.67 156.21)
+			(xy 139.7 158.75) (xy 139.7 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7117,33 +7263,13 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 153.67) (xy 171.45 161.29)
+			(xy 157.48 165.1) (xy 157.48 172.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "09adb776-49c8-4c8a-87b8-a0a5c94d527d")
-	)
-	(wire
-		(pts
-			(xy 279.4 158.75) (xy 284.48 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a0572f2-14dd-45bc-8818-1c9a11f3a222")
-	)
-	(wire
-		(pts
-			(xy 307.34 95.25) (xy 307.34 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f12b38a-636c-46dd-a6c4-bfab48baebb5")
 	)
 	(wire
 		(pts
@@ -7157,7 +7283,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 143.51) (xy 232.41 151.13)
+			(xy 218.44 154.94) (xy 218.44 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7167,27 +7293,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 156.21) (xy 260.35 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "12fb2e9a-9a05-499a-a0ef-4dc460df4b94")
-	)
-	(wire
-		(pts
-			(xy 256.54 167.64) (xy 279.4 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "137c220e-364a-4465-95a7-b8d825c4e9cc")
-	)
-	(wire
-		(pts
-			(xy 161.29 156.21) (xy 161.29 163.83)
+			(xy 147.32 167.64) (xy 147.32 175.26)
 		)
 		(stroke
 			(width 0)
@@ -7207,7 +7313,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 156.21) (xy 153.67 156.21)
+			(xy 133.35 167.64) (xy 139.7 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7227,7 +7333,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 134.62) (xy 215.9 135.89)
+			(xy 201.93 146.05) (xy 201.93 147.32)
 		)
 		(stroke
 			(width 0)
@@ -7237,23 +7343,13 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 158.75) (xy 217.17 158.75)
+			(xy 173.99 170.18) (xy 203.2 170.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1a70d301-fbae-4c10-b383-67f98c4be0ed")
-	)
-	(wire
-		(pts
-			(xy 114.3 106.68) (xy 120.65 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1fe9a51d-977e-4b55-ac5b-38957b6ccb02")
 	)
 	(wire
 		(pts
@@ -7267,7 +7363,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 147.32) (xy 161.29 156.21)
+			(xy 147.32 158.75) (xy 147.32 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7277,7 +7373,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 151.13) (xy 248.92 151.13)
+			(xy 218.44 162.56) (xy 234.95 162.56)
 		)
 		(stroke
 			(width 0)
@@ -7287,17 +7383,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 161.29) (xy 260.35 161.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "253e67a6-cd76-4112-8004-bfe3d7ed4a67")
-	)
-	(wire
-		(pts
-			(xy 302.26 105.41) (xy 302.26 130.81)
+			(xy 300.99 90.17) (xy 300.99 144.78)
 		)
 		(stroke
 			(width 0)
@@ -7307,17 +7393,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 53.34) (xy 162.56 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dbec2fa-072a-4458-90c6-f3e142dfe8ac")
-	)
-	(wire
-		(pts
-			(xy 232.41 143.51) (xy 233.68 143.51)
+			(xy 218.44 154.94) (xy 219.71 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7327,7 +7403,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 156.21) (xy 256.54 156.21)
+			(xy 237.49 167.64) (xy 250.19 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7337,17 +7413,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 161.29) (xy 256.54 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "30412eba-0efa-4fe1-991f-2539eb3b4656")
-	)
-	(wire
-		(pts
-			(xy 248.92 140.97) (xy 248.92 147.32)
+			(xy 234.95 152.4) (xy 234.95 158.75)
 		)
 		(stroke
 			(width 0)
@@ -7357,7 +7423,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 158.75) (xy 233.68 158.75)
+			(xy 203.2 170.18) (xy 219.71 170.18)
 		)
 		(stroke
 			(width 0)
@@ -7367,7 +7433,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 68.58) (xy 162.56 82.55)
+			(xy 163.83 68.58) (xy 163.83 82.55)
 		)
 		(stroke
 			(width 0)
@@ -7377,7 +7443,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 77.47) (xy 198.12 77.47)
+			(xy 173.99 77.47) (xy 198.12 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7387,7 +7453,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 132.08) (xy 200.66 132.08)
+			(xy 181.61 143.51) (xy 186.69 143.51)
 		)
 		(stroke
 			(width 0)
@@ -7407,7 +7473,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 95.25) (xy 302.26 95.25)
+			(xy 297.18 80.01) (xy 325.12 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7417,17 +7483,7 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 140.97) (xy 306.07 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5840d6d3-fd53-455d-a60f-0da108d02736")
-	)
-	(wire
-		(pts
-			(xy 195.58 137.16) (xy 200.66 137.16)
+			(xy 181.61 148.59) (xy 186.69 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7437,17 +7493,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 90.17) (xy 147.32 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "611da062-b885-4c37-ac50-7a502f06c807")
-	)
-	(wire
-		(pts
-			(xy 358.14 73.66) (xy 378.46 73.66)
+			(xy 358.14 80.01) (xy 378.46 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7457,7 +7503,7 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 73.66) (xy 355.6 73.66)
+			(xy 325.12 80.01) (xy 355.6 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7467,7 +7513,17 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 52.07) (xy 160.02 53.34)
+			(xy 114.3 91.44) (xy 114.3 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65f4dbfc-b1cd-47b4-a333-6bbd0cc879d6")
+	)
+	(wire
+		(pts
+			(xy 163.83 52.07) (xy 163.83 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7507,7 +7563,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 77.47) (xy 232.41 77.47)
+			(xy 198.12 77.47) (xy 281.94 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7517,17 +7573,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 106.68) (xy 114.3 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72e5d453-b097-4971-a9cd-72cdf4688e70")
-	)
-	(wire
-		(pts
-			(xy 162.56 97.79) (xy 162.56 100.33)
+			(xy 163.83 97.79) (xy 163.83 100.33)
 		)
 		(stroke
 			(width 0)
@@ -7537,7 +7583,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 156.21) (xy 172.72 156.21)
+			(xy 152.4 167.64) (xy 158.75 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7547,43 +7593,13 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 109.22) (xy 93.98 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f873902-c2e6-4bef-8a85-7a8d1b81d31f")
-	)
-	(wire
-		(pts
-			(xy 271.78 140.97) (xy 293.37 140.97)
+			(xy 257.81 152.4) (xy 285.75 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "7ff5f659-bc1f-4cbb-891c-08f0176a1379")
-	)
-	(wire
-		(pts
-			(xy 93.98 109.22) (xy 99.06 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8098839a-f4db-41b4-9543-8a760f441781")
-	)
-	(wire
-		(pts
-			(xy 275.59 158.75) (xy 279.4 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8137bfcc-65a8-4066-bfc7-1c527c90841d")
 	)
 	(wire
 		(pts
@@ -7597,7 +7613,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 43.18) (xy 175.26 53.34)
+			(xy 176.53 43.18) (xy 176.53 53.34)
 		)
 		(stroke
 			(width 0)
@@ -7607,7 +7623,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 134.62) (xy 195.58 134.62)
+			(xy 156.21 146.05) (xy 181.61 146.05)
 		)
 		(stroke
 			(width 0)
@@ -7617,7 +7633,17 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 68.58) (xy 172.72 77.47)
+			(xy 129.54 90.17) (xy 148.59 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d602329-4c44-4825-99da-e2af2640f515")
+	)
+	(wire
+		(pts
+			(xy 173.99 68.58) (xy 173.99 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7647,7 +7673,17 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 161.29) (xy 172.72 161.29)
+			(xy 95.25 90.17) (xy 114.3 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90352096-774a-40a1-882d-94f21f4f64c5")
+	)
+	(wire
+		(pts
+			(xy 157.48 172.72) (xy 158.75 172.72)
 		)
 		(stroke
 			(width 0)
@@ -7657,23 +7693,13 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 130.81) (xy 321.31 133.35)
+			(xy 130.81 101.6) (xy 137.16 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "92b182be-657d-4075-8266-2275bce5748f")
-	)
-	(wire
-		(pts
-			(xy 93.98 114.3) (xy 114.3 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95702a84-0a00-4f04-aaa9-8984d923d3df")
+		(uuid "916bd74b-18bd-4b10-aa47-74779af6d7c8")
 	)
 	(wire
 		(pts
@@ -7717,16 +7743,6 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 90.17) (xy 97.79 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9f071df0-512d-45a9-8dab-5cff0b6e3cef")
-	)
-	(wire
-		(pts
 			(xy 62.23 95.25) (xy 62.23 97.79)
 		)
 		(stroke
@@ -7737,16 +7753,6 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 73.66) (xy 325.12 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2f72cbb-aa03-4f78-9b64-45e318ef4407")
-	)
-	(wire
-		(pts
 			(xy 86.36 240.03) (xy 95.25 240.03)
 		)
 		(stroke
@@ -7754,6 +7760,16 @@
 			(type default)
 		)
 		(uuid "a7552da3-e195-480b-b8d4-14737d688a8b")
+	)
+	(wire
+		(pts
+			(xy 300.99 90.17) (xy 297.18 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aca9b38a-e92c-4fc5-9cd3-11f53a5d300f")
 	)
 	(wire
 		(pts
@@ -7777,7 +7793,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 158.75) (xy 166.37 156.21)
+			(xy 152.4 170.18) (xy 152.4 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7797,7 +7813,7 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 153.67) (xy 233.68 153.67)
+			(xy 217.17 165.1) (xy 219.71 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7807,7 +7823,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 134.62) (xy 195.58 137.16)
+			(xy 181.61 146.05) (xy 181.61 148.59)
 		)
 		(stroke
 			(width 0)
@@ -7817,7 +7833,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 156.21) (xy 251.46 156.21)
+			(xy 234.95 167.64) (xy 237.49 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7847,17 +7863,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 77.47) (xy 232.41 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c205a114-a29a-4716-9f18-fe64002b8b1c")
-	)
-	(wire
-		(pts
-			(xy 231.14 147.32) (xy 248.92 147.32)
+			(xy 217.17 158.75) (xy 234.95 158.75)
 		)
 		(stroke
 			(width 0)
@@ -7867,7 +7873,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 135.89) (xy 217.17 135.89)
+			(xy 201.93 147.32) (xy 203.2 147.32)
 		)
 		(stroke
 			(width 0)
@@ -7877,27 +7883,7 @@
 	)
 	(wire
 		(pts
-			(xy 321.31 148.59) (xy 321.31 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7b980dd-9caf-4eb9-8369-3dafa0ea4ac9")
-	)
-	(wire
-		(pts
-			(xy 97.79 104.14) (xy 99.06 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf8ad9bf-4a5d-41f8-b6d6-0e584b5ec012")
-	)
-	(wire
-		(pts
-			(xy 251.46 140.97) (xy 271.78 140.97)
+			(xy 237.49 152.4) (xy 257.81 152.4)
 		)
 		(stroke
 			(width 0)
@@ -7907,7 +7893,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 151.13) (xy 248.92 156.21)
+			(xy 234.95 162.56) (xy 234.95 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7917,13 +7903,33 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 147.32) (xy 231.14 153.67)
+			(xy 217.17 158.75) (xy 217.17 165.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d2c5a3b0-279a-45a3-bdd6-7bac817bd53d")
+	)
+	(wire
+		(pts
+			(xy 130.81 90.17) (xy 130.81 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2ef5cca-eb4e-45c9-be69-a2979e08fbd2")
+	)
+	(wire
+		(pts
+			(xy 358.14 80.01) (xy 358.14 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d40691b2-7b65-417f-a8dd-f7634a0813ce")
 	)
 	(wire
 		(pts
@@ -7937,23 +7943,13 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 43.18) (xy 175.26 43.18)
+			(xy 165.1 43.18) (xy 176.53 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "d715e3bb-959a-4f8c-8897-79876b96a9a0")
-	)
-	(wire
-		(pts
-			(xy 97.79 90.17) (xy 97.79 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcce858d-7a09-4c33-b185-7b39e16c2da4")
 	)
 	(wire
 		(pts
@@ -7977,7 +7973,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 140.97) (xy 251.46 156.21)
+			(xy 237.49 152.4) (xy 237.49 167.64)
 		)
 		(stroke
 			(width 0)
@@ -7987,17 +7983,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 158.75) (xy 279.4 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0b5fb7c-24af-4b28-8ff4-682ef864883a")
-	)
-	(wire
-		(pts
-			(xy 217.17 140.97) (xy 217.17 158.75)
+			(xy 203.2 152.4) (xy 203.2 170.18)
 		)
 		(stroke
 			(width 0)
@@ -8007,7 +7993,7 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 138.43) (xy 233.68 138.43)
+			(xy 218.44 149.86) (xy 219.71 149.86)
 		)
 		(stroke
 			(width 0)
@@ -8017,23 +8003,13 @@
 	)
 	(wire
 		(pts
-			(xy 283.21 105.41) (xy 287.02 105.41)
+			(xy 281.94 90.17) (xy 274.32 90.17)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e5b8a81c-4de4-4b06-b8aa-ae4a67140613")
-	)
-	(wire
-		(pts
-			(xy 97.79 90.17) (xy 125.73 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e65c62dc-764e-4286-a728-b817633c6df9")
+		(uuid "e50e23cf-af79-453d-b796-93ccf8c847fd")
 	)
 	(wire
 		(pts
@@ -8047,23 +8023,23 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 132.08) (xy 195.58 134.62)
+			(xy 355.6 80.01) (xy 355.6 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0251241-a672-4d80-b267-1736213bcb0c")
+	)
+	(wire
+		(pts
+			(xy 181.61 143.51) (xy 181.61 146.05)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f27f64d7-b93a-4623-bd4d-c1d626ae2282")
-	)
-	(wire
-		(pts
-			(xy 302.26 130.81) (xy 321.31 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4bc0eeb-73e6-494e-bccc-a5ebc43416c9")
 	)
 	(wire
 		(pts
@@ -8085,18 +8061,8 @@
 		)
 		(uuid "f9483054-2c53-42c8-b1d9-0219aa7ec0bd")
 	)
-	(wire
-		(pts
-			(xy 232.41 92.71) (xy 287.02 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd8e6117-1c4a-4772-8351-ce3706177f25")
-	)
 	(label "BMS_FAULT_DELAYED"
-		(at 100.33 90.17 0)
+		(at 95.25 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8106,7 +8072,7 @@
 		(uuid "0ef79aa1-ce91-4f94-874e-e47f8b11667f")
 	)
 	(label "nIMD_FAULT_DELAYED"
-		(at 251.46 140.97 0)
+		(at 237.49 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8117,7 +8083,7 @@
 	)
 	(hierarchical_label "nIMD_FAULT_5V"
 		(shape input)
-		(at 170.18 134.62 180)
+		(at 156.21 146.05 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8128,7 +8094,7 @@
 	)
 	(hierarchical_label "nBMS_FAULT_VCU"
 		(shape output)
-		(at 120.65 106.68 0)
+		(at 137.16 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8139,7 +8105,7 @@
 	)
 	(hierarchical_label "Shutdown_TB_In"
 		(shape input)
-		(at 144.78 43.18 180)
+		(at 165.1 43.18 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8150,7 +8116,7 @@
 	)
 	(hierarchical_label "nIMD_FAULT_VCU"
 		(shape output)
-		(at 284.48 158.75 0)
+		(at 250.19 167.64 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8161,7 +8127,7 @@
 	)
 	(hierarchical_label "Shutdown_TB_Out"
 		(shape output)
-		(at 378.46 73.66 0)
+		(at 378.46 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8183,7 +8149,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC00")
-		(at 224.79 138.43 0)
+		(at 210.82 149.86 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8194,7 +8160,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d6c5d92-a48c-4722-b26a-dcc728d3d396")
 		(property "Reference" "U19"
-			(at 224.7817 129.54 0)
+			(at 210.8117 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8204,7 +8170,7 @@
 			)
 		)
 		(property "Value" "SN74HC132QDRQ1"
-			(at 224.7817 132.08 0)
+			(at 210.8117 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8214,7 +8180,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8225,7 +8191,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8236,7 +8202,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8247,7 +8213,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8258,7 +8224,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8269,7 +8235,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8280,7 +8246,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 224.79 138.43 0)
+			(at 210.82 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8343,7 +8309,7 @@
 	)
 	(symbol
 		(lib_id "formula_slug_symbol_library:1-1462039-8")
-		(at 294.64 95.25 90)
+		(at 289.56 80.01 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8354,7 +8320,7 @@
 		(fields_autoplaced yes)
 		(uuid "10fbce8d-a716-49df-a264-6b90edf4cadb")
 		(property "Reference" "K2"
-			(at 284.988 72.644 0)
+			(at 279.908 57.404 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,7 +8331,7 @@
 			)
 		)
 		(property "Value" "1-1462039-8"
-			(at 287.274 71.882 0)
+			(at 282.194 56.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8376,7 +8342,7 @@
 			)
 		)
 		(property "Footprint" "formula_slug_footprint_library:RELAY_1-1462039-8"
-			(at 294.894 93.98 0)
+			(at 289.814 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8388,7 +8354,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=108-98001&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1-1462039-8"
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8400,7 +8366,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8411,7 +8377,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8422,7 +8388,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8433,7 +8399,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8444,7 +8410,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 294.64 95.25 0)
+			(at 289.56 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8730,7 +8696,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 325.12 73.66 0)
+		(at 325.12 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8741,7 +8707,7 @@
 		(fields_autoplaced yes)
 		(uuid "2435420e-8a49-46c4-a952-348ddfbc65b3")
 		(property "Reference" "TP12"
-			(at 327.66 69.0879 0)
+			(at 327.66 75.4379 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8752,7 +8718,7 @@
 			)
 		)
 		(property "Value" "Post_IMD_TP"
-			(at 327.66 71.6279 0)
+			(at 327.66 77.9779 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8763,7 +8729,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 330.2 73.66 0)
+			(at 330.2 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8774,7 +8740,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 330.2 73.66 0)
+			(at 330.2 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8785,7 +8751,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8796,7 +8762,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8807,7 +8773,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8818,7 +8784,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8829,7 +8795,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8840,7 +8806,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8851,7 +8817,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8862,7 +8828,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8873,7 +8839,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,7 +8850,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8895,7 +8861,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 325.12 73.66 0)
+			(at 325.12 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8919,7 +8885,7 @@
 	)
 	(symbol
 		(lib_id "formula_slug_symbol_library:1-1462039-8")
-		(at 172.72 60.96 0)
+		(at 173.99 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8930,7 +8896,7 @@
 		(fields_autoplaced yes)
 		(uuid "25384f97-43ae-42ba-bf1e-a3be49daaa26")
 		(property "Reference" "K1"
-			(at 195.326 51.308 0)
+			(at 196.596 51.308 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8941,7 +8907,7 @@
 			)
 		)
 		(property "Value" "1-1462039-8"
-			(at 196.088 53.594 0)
+			(at 197.358 53.594 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8952,7 +8918,7 @@
 			)
 		)
 		(property "Footprint" "formula_slug_footprint_library:RELAY_1-1462039-8"
-			(at 173.99 61.214 0)
+			(at 175.26 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8964,7 +8930,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=108-98001&DocType=Data%20Sheet&DocLang=English&DocFormat=pdf&PartCntxt=1-1462039-8"
-			(at 172.72 60.96 0)
+			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8976,7 +8942,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 172.72 60.96 0)
+			(at 173.99 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,7 +8987,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:MCP6004")
-		(at 180.34 158.75 0)
+		(at 166.37 170.18 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9031,7 +8997,7 @@
 		(dnp no)
 		(uuid "256bee9c-e212-4e22-b168-1095242fd564")
 		(property "Reference" "U9"
-			(at 183.896 151.892 0)
+			(at 169.926 163.322 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9041,7 +9007,7 @@
 			)
 		)
 		(property "Value" "MCP6004"
-			(at 183.896 154.432 0)
+			(at 169.926 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9051,7 +9017,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 179.07 156.21 0)
+			(at 165.1 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9062,7 +9028,7 @@
 			)
 		)
 		(property "Datasheet" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 181.61 153.67 0)
+			(at 167.64 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9073,7 +9039,7 @@
 			)
 		)
 		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9084,7 +9050,7 @@
 			)
 		)
 		(property "Digi PN" "MCP6004T-I/SLCT-ND"
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9095,7 +9061,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/microchip-technology/MCP6004T-I-SL/523092"
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9106,7 +9072,7 @@
 			)
 		)
 		(property "MFG" "Microchip Technology"
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9117,7 +9083,7 @@
 			)
 		)
 		(property "MFG PN" "MCP6004T-I/SL"
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9128,7 +9094,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9139,7 +9105,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9150,7 +9116,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9161,7 +9127,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9172,7 +9138,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9183,7 +9149,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9194,7 +9160,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9205,7 +9171,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9216,7 +9182,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9227,7 +9193,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 180.34 158.75 0)
+			(at 166.37 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9289,300 +9255,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6004")
-		(at 106.68 106.68 0)
-		(unit 2)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2889bf95-5448-4d02-8f43-69cb95a7bf6a")
-		(property "Reference" "U17"
-			(at 106.68 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6004"
-			(at 106.68 99.06 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 105.41 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 107.95 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi PN" "MCP6004T-I/SLCT-ND"
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/microchip-technology/MCP6004T-I-SL/523092"
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "Microchip Technology"
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG PN" "MCP6004T-I/SL"
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Link" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP PN" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Name" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" ""
-			(at 106.68 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "f28d48a4-799c-486a-865e-ad27de96bf0f")
-		)
-		(pin "12"
-			(uuid "1057d716-b6b0-4aa8-a5e2-7e7167345ee5")
-		)
-		(pin "10"
-			(uuid "ef2b48b0-6ec8-4c63-a80e-bfd9e6a1aebf")
-		)
-		(pin "14"
-			(uuid "c36a8a19-0fe5-4e20-aab7-fa7c9ef4e053")
-		)
-		(pin "3"
-			(uuid "b717d565-706a-4bd9-94cb-9e2182a2712d")
-		)
-		(pin "11"
-			(uuid "a4826342-0546-4151-a466-95a1e0b0725c")
-		)
-		(pin "6"
-			(uuid "38def630-d96e-4514-ae77-713ff1f67f1e")
-		)
-		(pin "9"
-			(uuid "39674d7b-a6f9-4e33-a3db-bf83c689dc53")
-		)
-		(pin "8"
-			(uuid "b719c578-c0fb-4e6e-9267-5487ef5acf59")
-		)
-		(pin "13"
-			(uuid "17d3eafd-7d16-40a5-87d9-3c206a8b7c7b")
-		)
-		(pin "5"
-			(uuid "cfc4b01d-88a7-43aa-9e4f-2f9bc08eeaab")
-		)
-		(pin "4"
-			(uuid "86b181fd-5d55-4571-a2c7-3308b1b76648")
-		)
-		(pin "1"
-			(uuid "844a3328-7cb2-4c1a-a44b-c4fb8ccda190")
-		)
-		(pin "2"
-			(uuid "26d1461a-b168-4191-b824-ad781f696b88")
-		)
-		(instances
-			(project "tractive-battery-board"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
-					(reference "U17")
-					(unit 2)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 321.31 149.86 0)
+		(at 300.99 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9593,7 +9267,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a4ac60b-4e9d-46c0-ba3e-3dbc3c58fd9a")
 		(property "Reference" "#PWR0117"
-			(at 321.31 156.21 0)
+			(at 300.99 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9604,7 +9278,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 321.31 154.94 0)
+			(at 300.99 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9614,7 +9288,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9625,7 +9299,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9636,7 +9310,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9647,7 +9321,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9658,7 +9332,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9669,7 +9343,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9680,7 +9354,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 321.31 149.86 0)
+			(at 300.99 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9785,7 +9459,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 147.32 156.21 0)
+		(at 133.35 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9796,7 +9470,7 @@
 		(fields_autoplaced yes)
 		(uuid "37c280da-c895-406a-a0a1-67b920a04ee2")
 		(property "Reference" "#PWR0103"
-			(at 147.32 160.02 0)
+			(at 133.35 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9807,7 +9481,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 147.32 151.13 0)
+			(at 133.35 162.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9817,7 +9491,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 156.21 0)
+			(at 133.35 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9828,7 +9502,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 156.21 0)
+			(at 133.35 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9839,7 +9513,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 147.32 156.21 0)
+			(at 133.35 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10132,6 +9806,816 @@
 		)
 	)
 	(symbol
+		(lib_id "FS_3_Global_Symbol_Library:SN74HCS08DR")
+		(at 71.12 45.72 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c7ef901-5eda-4d04-b20f-b4fa8488880c")
+		(property "Reference" "U13"
+			(at 71.1117 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS08DR"
+			(at 71.1117 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf"
+			(at 70.866 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input AND gate"
+			(at 69.342 52.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS08DRCT-ND"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS08DR/12342946"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS08DR"
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 71.12 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "108328b1-34d6-4d62-a359-986ab3b05799")
+		)
+		(pin "2"
+			(uuid "2c3fcf68-f3ec-43db-b430-855b5c70140e")
+		)
+		(pin "3"
+			(uuid "a94781c9-d5df-4eee-beae-4e59557d1f79")
+		)
+		(pin "4"
+			(uuid "64721fb9-78ce-4e6b-9300-4999bfb8475a")
+		)
+		(pin "5"
+			(uuid "14c7d2df-2fae-4108-9e5f-26db259c3b64")
+		)
+		(pin "6"
+			(uuid "d5cf1993-3d28-4c64-8ff2-fe7b7838720e")
+		)
+		(pin "9"
+			(uuid "74537468-8f3d-4590-95ba-9455bcfbf6ef")
+		)
+		(pin "10"
+			(uuid "b3b34b0f-e95f-4659-b2d5-3fcc9342a76e")
+		)
+		(pin "8"
+			(uuid "b2887d08-e674-409d-9baf-2b1644e75eaa")
+		)
+		(pin "12"
+			(uuid "807c3eaf-543d-45d2-9658-4457147bba5b")
+		)
+		(pin "13"
+			(uuid "758551bd-479d-4d7c-ba0b-a99639c648f7")
+		)
+		(pin "11"
+			(uuid "5b2ba142-9fcf-4371-bf0b-5af997bc2c5a")
+		)
+		(pin "14"
+			(uuid "27b53e38-f782-4abf-bae2-1bfa6ade18a8")
+		)
+		(pin "7"
+			(uuid "113f0d9c-61c6-45d9-bd60-ea8643aa8883")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U13")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_3_Global_Symbol_Library:SN74HCS08DR")
+		(at 96.52 45.72 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c7ef901-5eda-4d04-b20f-b4fa8488880c")
+		(property "Reference" "U13"
+			(at 96.5117 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS08DR"
+			(at 96.5117 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf"
+			(at 96.266 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input AND gate"
+			(at 94.742 52.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS08DRCT-ND"
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS08DR/12342946"
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS08DR"
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 96.52 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "108328b1-34d6-4d62-a359-986ab3b05799")
+		)
+		(pin "2"
+			(uuid "2c3fcf68-f3ec-43db-b430-855b5c70140e")
+		)
+		(pin "3"
+			(uuid "a94781c9-d5df-4eee-beae-4e59557d1f79")
+		)
+		(pin "4"
+			(uuid "64721fb9-78ce-4e6b-9300-4999bfb8475a")
+		)
+		(pin "5"
+			(uuid "14c7d2df-2fae-4108-9e5f-26db259c3b64")
+		)
+		(pin "6"
+			(uuid "d5cf1993-3d28-4c64-8ff2-fe7b7838720e")
+		)
+		(pin "9"
+			(uuid "74537468-8f3d-4590-95ba-9455bcfbf6ef")
+		)
+		(pin "10"
+			(uuid "b3b34b0f-e95f-4659-b2d5-3fcc9342a76e")
+		)
+		(pin "8"
+			(uuid "b2887d08-e674-409d-9baf-2b1644e75eaa")
+		)
+		(pin "12"
+			(uuid "807c3eaf-543d-45d2-9658-4457147bba5b")
+		)
+		(pin "13"
+			(uuid "758551bd-479d-4d7c-ba0b-a99639c648f7")
+		)
+		(pin "11"
+			(uuid "5b2ba142-9fcf-4371-bf0b-5af997bc2c5a")
+		)
+		(pin "14"
+			(uuid "27b53e38-f782-4abf-bae2-1bfa6ade18a8")
+		)
+		(pin "7"
+			(uuid "113f0d9c-61c6-45d9-bd60-ea8643aa8883")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U13")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_3_Global_Symbol_Library:SN74HCS08DR")
+		(at 118.11 45.72 0)
+		(unit 4)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c7ef901-5eda-4d04-b20f-b4fa8488880c")
+		(property "Reference" "U13"
+			(at 118.1017 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS08DR"
+			(at 118.1017 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs08.pdf"
+			(at 117.856 40.132 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "quad 2-input AND gate"
+			(at 116.332 52.578 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS08DRCT-ND"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS08DR/12342946"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS08DR"
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 118.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "108328b1-34d6-4d62-a359-986ab3b05799")
+		)
+		(pin "2"
+			(uuid "2c3fcf68-f3ec-43db-b430-855b5c70140e")
+		)
+		(pin "3"
+			(uuid "a94781c9-d5df-4eee-beae-4e59557d1f79")
+		)
+		(pin "4"
+			(uuid "64721fb9-78ce-4e6b-9300-4999bfb8475a")
+		)
+		(pin "5"
+			(uuid "14c7d2df-2fae-4108-9e5f-26db259c3b64")
+		)
+		(pin "6"
+			(uuid "d5cf1993-3d28-4c64-8ff2-fe7b7838720e")
+		)
+		(pin "9"
+			(uuid "74537468-8f3d-4590-95ba-9455bcfbf6ef")
+		)
+		(pin "10"
+			(uuid "b3b34b0f-e95f-4659-b2d5-3fcc9342a76e")
+		)
+		(pin "8"
+			(uuid "b2887d08-e674-409d-9baf-2b1644e75eaa")
+		)
+		(pin "12"
+			(uuid "807c3eaf-543d-45d2-9658-4457147bba5b")
+		)
+		(pin "13"
+			(uuid "758551bd-479d-4d7c-ba0b-a99639c648f7")
+		)
+		(pin "11"
+			(uuid "5b2ba142-9fcf-4371-bf0b-5af997bc2c5a")
+		)
+		(pin "14"
+			(uuid "27b53e38-f782-4abf-bae2-1bfa6ade18a8")
+		)
+		(pin "7"
+			(uuid "113f0d9c-61c6-45d9-bd60-ea8643aa8883")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U13")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 52.07 101.6 0)
 		(unit 1)
@@ -10368,7 +10852,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC00")
-		(at 241.3 156.21 0)
+		(at 227.33 167.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10379,7 +10863,7 @@
 		(fields_autoplaced yes)
 		(uuid "426c6400-aac9-4b6b-8f0f-36b9ee82413f")
 		(property "Reference" "U19"
-			(at 241.2917 147.32 0)
+			(at 227.3217 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10389,7 +10873,7 @@
 			)
 		)
 		(property "Value" "SN74HC132QDRQ1"
-			(at 241.2917 149.86 0)
+			(at 227.3217 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10399,7 +10883,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10410,7 +10894,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10421,7 +10905,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10432,7 +10916,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10443,7 +10927,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10454,7 +10938,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10465,7 +10949,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 241.3 156.21 0)
+			(at 227.33 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10840,7 +11324,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 171.45 146.05 0)
+		(at 157.48 157.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10851,7 +11335,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e78b9f3-dda8-4328-b256-6a0d026dec17")
 		(property "Reference" "#PWR0109"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10862,7 +11346,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 171.45 140.97 0)
+			(at 157.48 152.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10872,7 +11356,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 146.05 0)
+			(at 157.48 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10883,7 +11367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 146.05 0)
+			(at 157.48 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10894,7 +11378,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 171.45 146.05 0)
+			(at 157.48 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10917,8 +11401,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 271.78 140.97 180)
+		(lib_id "Connector_Generic:Conn_01x04")
+		(at 358.14 90.17 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10927,31 +11412,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "55239d0b-eaba-4b0d-a48a-7337954df119")
-		(property "Reference" "TP11"
-			(at 274.32 143.0019 0)
+		(uuid "54664656-cc46-4a13-9b15-3cb17500a1eb")
+		(property "Reference" "J10"
+			(at 359.41 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "IMD_FAULT_TP"
-			(at 274.32 145.5419 0)
+		(property "Value" "Shutdown IL"
+			(at 359.41 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 266.7 140.97 0)
+		(property "Footprint" ""
+			(at 358.14 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10962,7 +11445,95 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 266.7 140.97 0)
+			(at 358.14 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 358.14 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "4672f621-162c-40fb-af2b-a2dc5320a5c3")
+		)
+		(pin "2"
+			(uuid "9b1deeb0-79e1-44f0-9ac2-cc679671b9d4")
+		)
+		(pin "4"
+			(uuid "889b3f74-5953-4a95-8ad0-7d5795f3a2d0")
+		)
+		(pin "1"
+			(uuid "b1592fec-e677-44e1-a793-877edabbdd3f")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 257.81 152.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55239d0b-eaba-4b0d-a48a-7337954df119")
+		(property "Reference" "TP11"
+			(at 260.35 154.4319 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "IMD_FAULT_TP"
+			(at 260.35 156.9719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 252.73 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10973,7 +11544,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10984,7 +11555,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10995,7 +11566,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11006,7 +11577,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11017,7 +11588,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11028,7 +11599,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11039,7 +11610,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11050,7 +11621,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11061,7 +11632,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11072,7 +11643,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11083,7 +11654,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 271.78 140.97 0)
+			(at 257.81 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11107,7 +11678,7 @@
 	)
 	(symbol
 		(lib_id "FS_4_Global_Symbol_Library:SZNUD3124DMT1G")
-		(at 321.31 140.97 0)
+		(at 300.99 152.4 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11118,7 +11689,7 @@
 		(fields_autoplaced yes)
 		(uuid "56305919-0460-4061-bc66-20f83f45e7fc")
 		(property "Reference" "U15"
-			(at 323.85 139.6999 0)
+			(at 303.53 151.1299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11129,7 +11700,7 @@
 			)
 		)
 		(property "Value" "SZNUD3124DMT1G"
-			(at 323.85 142.2399 0)
+			(at 303.53 153.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11140,7 +11711,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
-			(at 348.234 124.968 0)
+			(at 327.914 136.398 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11152,7 +11723,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nud3124-d.pdf"
-			(at 353.568 130.048 0)
+			(at 333.248 141.478 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11164,7 +11735,7 @@
 			)
 		)
 		(property "Description" "Relay Driver (Dual Case)"
-			(at 338.074 122.428 0)
+			(at 317.754 133.858 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11175,7 +11746,7 @@
 			)
 		)
 		(property "Digi PN" "SZNUD3124DMT1GOSCT-ND"
-			(at 339.344 119.888 0)
+			(at 319.024 131.318 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11186,7 +11757,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/onsemi/SZNUD3124DMT1G/3063415"
-			(at 365.252 127.508 0)
+			(at 344.932 138.938 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11197,7 +11768,7 @@
 			)
 		)
 		(property "MFG" "onsemi"
-			(at 329.438 132.588 0)
+			(at 309.118 144.018 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11208,7 +11779,7 @@
 			)
 		)
 		(property "MFG PN" "SZNUD3124DMT1G"
-			(at 334.772 117.348 0)
+			(at 314.452 128.778 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11219,7 +11790,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11230,7 +11801,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11241,7 +11812,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11252,7 +11823,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11263,7 +11834,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11274,7 +11845,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11285,7 +11856,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11296,7 +11867,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +11878,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11318,7 +11889,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +11900,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11340,7 +11911,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 321.31 140.97 0)
+			(at 300.99 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11373,6 +11944,278 @@
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
 					(reference "U15")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SZNUD3124DMT1G")
+		(at 300.99 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "56305919-0460-4061-bc66-20f83f45e7fc")
+		(property "Reference" "U15"
+			(at 303.53 181.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SZNUD3124DMT1G"
+			(at 303.53 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
+			(at 327.914 166.878 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nud3124-d.pdf"
+			(at 333.248 171.958 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" "Relay Driver (Dual Case)"
+			(at 317.754 164.338 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "SZNUD3124DMT1GOSCT-ND"
+			(at 319.024 161.798 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/onsemi/SZNUD3124DMT1G/3063415"
+			(at 344.932 169.418 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "onsemi"
+			(at 309.118 174.498 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SZNUD3124DMT1G"
+			(at 314.452 159.258 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 300.99 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1a77ce3a-6494-4d10-b227-30a3776d20a7")
+		)
+		(pin "6"
+			(uuid "b38dfbff-7531-4c04-923f-b0e0fbf4b33d")
+		)
+		(pin "1"
+			(uuid "77b6afd5-6f96-4b8c-9629-8c75ee430b5b")
+		)
+		(pin "5"
+			(uuid "8e692fd9-6961-4450-a473-69cefb62b8b7")
+		)
+		(pin "3"
+			(uuid "d5510367-aa55-4601-b54b-17adaa671577")
+		)
+		(pin "4"
+			(uuid "5322e621-b820-4df1-b9a7-a9411f42018b")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U15")
+					(unit 1)
 				)
 			)
 		)
@@ -11460,7 +12303,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC00")
-		(at 208.28 134.62 0)
+		(at 194.31 146.05 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11471,7 +12314,7 @@
 		(fields_autoplaced yes)
 		(uuid "5bf254c5-c7fc-4b07-8643-838bcf647377")
 		(property "Reference" "U19"
-			(at 208.2717 125.73 0)
+			(at 194.3017 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11481,7 +12324,7 @@
 			)
 		)
 		(property "Value" "SN74HC132QDRQ1"
-			(at 208.2717 128.27 0)
+			(at 194.3017 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11491,7 +12334,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11502,7 +12345,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11513,7 +12356,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,7 +12367,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11535,7 +12378,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11546,7 +12389,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11557,7 +12400,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 208.28 134.62 0)
+			(at 194.31 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11620,7 +12463,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 125.73 90.17 0)
+		(at 114.3 91.44 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -11631,7 +12474,7 @@
 		(dnp no)
 		(uuid "624514df-1068-4371-a06f-bfbc8c04ff96")
 		(property "Reference" "TP8"
-			(at 127.508 97.028 0)
+			(at 114.808 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11642,7 +12485,7 @@
 			)
 		)
 		(property "Value" "BMS_FAULT_TP"
-			(at 127.508 94.488 0)
+			(at 114.808 97.028 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11653,7 +12496,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 130.81 90.17 0)
+			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11664,7 +12507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 90.17 0)
+			(at 119.38 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11675,7 +12518,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11686,7 +12529,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11697,7 +12540,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11708,7 +12551,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11719,7 +12562,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11730,7 +12573,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11741,7 +12584,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11752,7 +12595,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11763,7 +12606,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11774,7 +12617,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11785,7 +12628,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 125.73 90.17 0)
+			(at 114.3 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11809,7 +12652,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 161.29 171.45 0)
+		(at 147.32 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11820,7 +12663,7 @@
 		(fields_autoplaced yes)
 		(uuid "63d71329-7d5b-4d45-a10e-1ba628751e16")
 		(property "Reference" "#PWR0107"
-			(at 161.29 177.8 0)
+			(at 147.32 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11831,7 +12674,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 161.29 176.53 0)
+			(at 147.32 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11841,7 +12684,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 161.29 171.45 0)
+			(at 147.32 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11852,7 +12695,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 171.45 0)
+			(at 147.32 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11863,7 +12706,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 161.29 171.45 0)
+			(at 147.32 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12394,7 +13237,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 166.37 158.75 180)
+		(at 152.4 170.18 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12404,7 +13247,7 @@
 		(dnp no)
 		(uuid "64fc976e-99e0-431d-9408-e12772739a9f")
 		(property "Reference" "TP9"
-			(at 168.91 163.068 90)
+			(at 154.94 174.498 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12415,7 +13258,7 @@
 			)
 		)
 		(property "Value" "IMD_DELAY_TP"
-			(at 166.37 163.068 90)
+			(at 152.4 174.498 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12426,7 +13269,7 @@
 			)
 		)
 		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 161.29 158.75 0)
+			(at 147.32 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12437,7 +13280,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 158.75 0)
+			(at 147.32 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12448,7 +13291,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 166.37 158.75 0)
+			(at 152.4 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12459,7 +13302,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12470,7 +13313,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12481,7 +13324,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12492,7 +13335,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12503,7 +13346,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12514,7 +13357,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12525,7 +13368,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12536,7 +13379,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12547,7 +13390,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12558,7 +13401,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 166.37 158.75 90)
+			(at 152.4 170.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12582,7 +13425,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 293.37 148.59 0)
+		(at 279.4 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12593,7 +13436,7 @@
 		(fields_autoplaced yes)
 		(uuid "660fde7c-3bb1-43b9-8bc5-e543900d5deb")
 		(property "Reference" "#PWR017"
-			(at 293.37 154.94 0)
+			(at 279.4 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12604,7 +13447,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 293.37 153.67 0)
+			(at 279.4 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12614,7 +13457,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 293.37 148.59 0)
+			(at 279.4 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12625,7 +13468,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 293.37 148.59 0)
+			(at 279.4 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12636,7 +13479,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 293.37 148.59 0)
+			(at 279.4 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12737,300 +13580,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Amplifier_Operational:MCP6004")
-		(at 267.97 158.75 0)
-		(unit 3)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "779baae7-4dae-4bf4-abe5-43cce26fc7aa")
-		(property "Reference" "U17"
-			(at 267.97 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MCP6004"
-			(at 267.97 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 266.7 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 269.24 153.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1MHz, Low-Power Op Amp, DIP-14/SOIC-14/TSSOP-14"
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi PN" "MCP6004T-I/SLCT-ND"
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/microchip-technology/MCP6004T-I-SL/523092"
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "Microchip Technology"
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG PN" "MCP6004T-I/SL"
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Link" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP PN" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Name" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" ""
-			(at 267.97 158.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "e538cae5-778d-4b62-84a5-8384d1e7d0b5")
-		)
-		(pin "12"
-			(uuid "1057d716-b6b0-4aa8-a5e2-7e7167345ee6")
-		)
-		(pin "10"
-			(uuid "1187c7f7-89cd-40e4-9797-083e13eceb4d")
-		)
-		(pin "14"
-			(uuid "c36a8a19-0fe5-4e20-aab7-fa7c9ef4e054")
-		)
-		(pin "3"
-			(uuid "b717d565-706a-4bd9-94cb-9e2182a2712e")
-		)
-		(pin "11"
-			(uuid "a4826342-0546-4151-a466-95a1e0b0725d")
-		)
-		(pin "6"
-			(uuid "7c55129d-cb24-4c33-b317-3d41a94c6f6b")
-		)
-		(pin "9"
-			(uuid "83af9b73-5c27-4d85-b8a3-a49c1dbc0870")
-		)
-		(pin "8"
-			(uuid "ce8b828e-9833-4855-9da5-d7ba5bf15e94")
-		)
-		(pin "13"
-			(uuid "17d3eafd-7d16-40a5-87d9-3c206a8b7c7c")
-		)
-		(pin "5"
-			(uuid "d7b3bd2c-8219-4c90-adb2-83142232b755")
-		)
-		(pin "4"
-			(uuid "86b181fd-5d55-4571-a2c7-3308b1b76649")
-		)
-		(pin "1"
-			(uuid "844a3328-7cb2-4c1a-a44b-c4fb8ccda191")
-		)
-		(pin "2"
-			(uuid "26d1461a-b168-4191-b824-ad781f696b89")
-		)
-		(instances
-			(project "tractive-battery-board"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
-					(reference "U17")
-					(unit 3)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
-		(at 256.54 148.59 0)
+		(at 246.38 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13041,7 +13592,7 @@
 		(fields_autoplaced yes)
 		(uuid "7aabce39-6343-45dc-a0be-bdb81854c555")
 		(property "Reference" "#PWR018"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13052,7 +13603,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 256.54 143.51 0)
+			(at 246.38 154.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13062,7 +13613,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 148.59 0)
+			(at 246.38 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,7 +13624,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 148.59 0)
+			(at 246.38 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13084,7 +13635,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 256.54 148.59 0)
+			(at 246.38 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13187,7 +13738,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 157.48 147.32 0)
+		(at 143.51 158.75 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -13198,7 +13749,7 @@
 		(dnp no)
 		(uuid "81b483fb-2f00-4c52-b4a3-064a69bed9a6")
 		(property "Reference" "D8"
-			(at 157.48 144.78 0)
+			(at 143.51 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13208,7 +13759,7 @@
 			)
 		)
 		(property "Value" "PMEG10020ELR"
-			(at 157.734 142.748 0)
+			(at 143.764 154.178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13218,7 +13769,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:Nexperia_CFP3_SOD-123W"
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13229,7 +13780,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/PMEG10020ELR-Q.pdf"
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13240,7 +13791,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13251,7 +13802,7 @@
 			)
 		)
 		(property "Digi PN" "1727-PMEG10020ELR-QXCT-ND"
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13262,7 +13813,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/nexperia-usa-inc/PMEG10020ELR-QX/16629682"
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13273,7 +13824,7 @@
 			)
 		)
 		(property "MFG" "Nexperia USA Inc."
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13284,7 +13835,7 @@
 			)
 		)
 		(property "MFG PN" "PMEG10020ELR-QX"
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13295,7 +13846,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13306,7 +13857,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13317,7 +13868,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13328,7 +13879,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13339,7 +13890,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13350,7 +13901,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13361,7 +13912,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13372,7 +13923,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13383,7 +13934,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13394,7 +13945,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 157.48 147.32 0)
+			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13421,7 +13972,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 157.48 156.21 90)
+		(at 143.51 167.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13431,7 +13982,7 @@
 		(dnp no)
 		(uuid "8a6af7d4-08ac-4203-920b-2a6b465df5be")
 		(property "Reference" "R45"
-			(at 157.48 150.876 90)
+			(at 143.51 162.306 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13441,7 +13992,7 @@
 			)
 		)
 		(property "Value" "820k"
-			(at 157.48 153.416 90)
+			(at 143.51 164.846 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13451,7 +14002,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 157.48 157.988 90)
+			(at 143.51 169.418 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13462,7 +14013,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 157.48 156.21 0)
+			(at 143.51 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13473,7 +14024,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 156.21 0)
+			(at 143.51 167.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13484,7 +14035,7 @@
 			)
 		)
 		(property "Digi PN" "311-820KGRCT-ND"
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13495,7 +14046,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/yageo/RC0603JR-07820KL/726833"
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13506,7 +14057,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13517,7 +14068,7 @@
 			)
 		)
 		(property "MFG PN" "RC0603JR-07820KL"
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13528,7 +14079,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13539,7 +14090,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13550,7 +14101,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13561,7 +14112,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13572,7 +14123,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13583,7 +14134,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13594,7 +14145,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13605,7 +14156,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13616,7 +14167,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13627,7 +14178,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 157.48 156.21 90)
+			(at 143.51 167.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13890,7 +14441,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 171.45 167.64 180)
+		(at 157.48 179.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13900,7 +14451,7 @@
 		(dnp no)
 		(uuid "8cd18cff-0709-4aba-8579-051a89eb96bd")
 		(property "Reference" "R47"
-			(at 173.99 166.3699 0)
+			(at 160.02 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13911,7 +14462,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 173.99 168.9099 0)
+			(at 160.02 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13922,7 +14473,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 173.228 167.64 90)
+			(at 159.258 179.07 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13933,7 +14484,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13944,7 +14495,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13955,7 +14506,7 @@
 			)
 		)
 		(property "Digi PN" "311-10KLDCT-ND"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13966,7 +14517,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/yageo/AC0603FR-0710KL/2827814"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +14528,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13988,7 +14539,7 @@
 			)
 		)
 		(property "MFG PN" "AC0603FR-0710KL"
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13999,7 +14550,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14010,7 +14561,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14021,7 +14572,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14032,7 +14583,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14043,7 +14594,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14054,7 +14605,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14065,7 +14616,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14076,7 +14627,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14087,7 +14638,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14098,7 +14649,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 171.45 167.64 0)
+			(at 157.48 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14631,7 +15182,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 293.37 144.78 180)
+		(at 279.4 156.21 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14641,7 +15192,7 @@
 		(dnp no)
 		(uuid "962542f0-151e-48e8-9737-b1df5980fa67")
 		(property "Reference" "R59"
-			(at 295.91 143.5099 0)
+			(at 281.94 154.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14652,7 +15203,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 295.91 146.0499 0)
+			(at 281.94 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14663,7 +15214,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 295.148 144.78 90)
+			(at 281.178 156.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14674,7 +15225,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYU-AC_51_ROHS_L"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14685,7 +15236,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14696,7 +15247,7 @@
 			)
 		)
 		(property "Digi PN" "311-10KLDCT-ND"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14707,7 +15258,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/yageo/AC0603FR-0710KL/2827814"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14718,7 +15269,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14729,7 +15280,7 @@
 			)
 		)
 		(property "MFG PN" "AC0603FR-0710KL"
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14740,7 +15291,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14751,7 +15302,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14762,7 +15313,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14773,7 +15324,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14784,7 +15335,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14795,7 +15346,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14806,7 +15357,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14817,7 +15368,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14828,7 +15379,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14839,7 +15390,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 293.37 144.78 0)
+			(at 279.4 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15214,7 +15765,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 171.45 149.86 0)
+		(at 157.48 161.29 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -15225,7 +15776,7 @@
 		(dnp no)
 		(uuid "9f01a642-de41-4f8e-8a7e-3183f1677802")
 		(property "Reference" "R46"
-			(at 168.91 148.5899 0)
+			(at 154.94 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15236,7 +15787,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 168.91 151.1299 0)
+			(at 154.94 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15247,7 +15798,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 173.228 149.86 90)
+			(at 159.258 161.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15258,7 +15809,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15269,7 +15820,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15280,7 +15831,7 @@
 			)
 		)
 		(property "Digi PN" "311-5.10KHRCT-ND"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15291,7 +15842,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15302,7 +15853,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15313,7 +15864,7 @@
 			)
 		)
 		(property "MFG PN" "RC0603FR-075K1L"
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15324,7 +15875,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15335,7 +15886,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15346,7 +15897,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15357,7 +15908,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15368,7 +15919,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15379,7 +15930,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15390,7 +15941,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15401,7 +15952,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15412,7 +15963,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15423,7 +15974,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 171.45 149.86 0)
+			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15907,7 +16458,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 256.54 152.4 0)
+		(at 246.38 163.83 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -15918,7 +16469,7 @@
 		(dnp no)
 		(uuid "b7484a41-c226-42bd-9c2f-9bb9e7efccab")
 		(property "Reference" "R4"
-			(at 254 151.1299 0)
+			(at 243.84 162.5599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15929,7 +16480,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 254 153.6699 0)
+			(at 243.84 165.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15940,7 +16491,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 258.318 152.4 90)
+			(at 248.158 163.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15951,7 +16502,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15962,7 +16513,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15973,7 +16524,7 @@
 			)
 		)
 		(property "Digi PN" "311-5.10KHRCT-ND"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15984,7 +16535,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/yageo/RC0603FR-075K1L/727268"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15995,7 +16546,7 @@
 			)
 		)
 		(property "MFG" "YAGEO"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16006,7 +16557,7 @@
 			)
 		)
 		(property "MFG PN" "RC0603FR-075K1L"
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16017,7 +16568,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16028,7 +16579,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16039,7 +16590,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16050,7 +16601,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16061,7 +16612,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16072,7 +16623,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16083,7 +16634,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16094,7 +16645,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16105,7 +16656,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16116,7 +16667,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 256.54 152.4 0)
+			(at 246.38 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16221,7 +16772,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 171.45 171.45 0)
+		(at 157.48 182.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16232,7 +16783,7 @@
 		(fields_autoplaced yes)
 		(uuid "ba89820a-1663-4776-8b59-f591c12770e6")
 		(property "Reference" "#PWR0110"
-			(at 171.45 177.8 0)
+			(at 157.48 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16243,7 +16794,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 171.45 176.53 0)
+			(at 157.48 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16253,7 +16804,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 171.45 171.45 0)
+			(at 157.48 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16264,7 +16815,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 171.45 171.45 0)
+			(at 157.48 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16275,7 +16826,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 171.45 171.45 0)
+			(at 157.48 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16770,8 +17321,8 @@
 	)
 	(symbol
 		(lib_id "FS_4_Global_Symbol_Library:SN74HCS14DR")
-		(at 132.08 90.17 0)
-		(unit 2)
+		(at 101.6 133.35 0)
+		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16781,7 +17332,7 @@
 		(fields_autoplaced yes)
 		(uuid "c9ad1ff7-f13b-4fbc-a4ef-8fcda14a9a60")
 		(property "Reference" "U12"
-			(at 133.35 81.28 0)
+			(at 102.87 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16791,7 +17342,7 @@
 			)
 		)
 		(property "Value" "SN74HCS14DR"
-			(at 133.35 83.82 0)
+			(at 102.87 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16801,7 +17352,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16812,7 +17363,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1770077278987"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16823,7 +17374,7 @@
 			)
 		)
 		(property "Description" "IC INVERT SCHMITT 6CH 1IN 14SOIC"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16834,7 +17385,7 @@
 			)
 		)
 		(property "Digi PN" "296-SN74HCS14DRDKR-ND"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16845,7 +17396,7 @@
 			)
 		)
 		(property "MFG" "Texas Instruments"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16856,7 +17407,7 @@
 			)
 		)
 		(property "MFG PN" "SN74HCS14DR"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16867,7 +17418,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS14DR/12695996"
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16878,7 +17429,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16889,7 +17440,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16900,7 +17451,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16911,7 +17462,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16922,7 +17473,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16933,7 +17484,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16944,7 +17495,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16955,7 +17506,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16966,7 +17517,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16977,7 +17528,817 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 132.08 90.17 0)
+			(at 101.6 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "103f8828-fca0-463b-adc5-8c3321c544f5")
+		)
+		(pin "2"
+			(uuid "bf944fc0-3e28-419b-941d-40096067d7aa")
+		)
+		(pin "3"
+			(uuid "718dbd8f-a5df-40f2-8977-529024a6bf45")
+		)
+		(pin "4"
+			(uuid "663530e2-1490-475b-84cb-230ab15d7d2f")
+		)
+		(pin "5"
+			(uuid "8f6723c8-9eb0-4ea8-ad47-9cc7d2d73cb6")
+		)
+		(pin "6"
+			(uuid "256f8a0e-cd67-4f7b-aa45-f4b26f30e5be")
+		)
+		(pin "9"
+			(uuid "7d55bd80-6735-43ba-bf5b-aeb13785f4ef")
+		)
+		(pin "8"
+			(uuid "a904c9ad-8c69-4a88-a81d-349495994dc6")
+		)
+		(pin "11"
+			(uuid "e2508139-5d10-423f-b875-5011f26dc29e")
+		)
+		(pin "10"
+			(uuid "0cfaa0fd-fa87-4efe-8034-5dbeae09bf53")
+		)
+		(pin "13"
+			(uuid "19cf6fe1-3d0a-42d3-ac95-69c322a8b0cb")
+		)
+		(pin "12"
+			(uuid "211282a8-c2e2-41de-a25a-883df5223f43")
+		)
+		(pin "14"
+			(uuid "1f238eed-8719-4998-b032-61566cd278e2")
+		)
+		(pin "7"
+			(uuid "91a64544-e80c-4e42-8a3b-48b64734a3e6")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U12")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SN74HCS14DR")
+		(at 101.6 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9ad1ff7-f13b-4fbc-a4ef-8fcda14a9a60")
+		(property "Reference" "U12"
+			(at 102.87 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS14DR"
+			(at 102.87 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1770077278987"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC INVERT SCHMITT 6CH 1IN 14SOIC"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS14DRDKR-ND"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS14DR"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS14DR/12695996"
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 101.6 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "103f8828-fca0-463b-adc5-8c3321c544f5")
+		)
+		(pin "2"
+			(uuid "bf944fc0-3e28-419b-941d-40096067d7aa")
+		)
+		(pin "3"
+			(uuid "718dbd8f-a5df-40f2-8977-529024a6bf45")
+		)
+		(pin "4"
+			(uuid "663530e2-1490-475b-84cb-230ab15d7d2f")
+		)
+		(pin "5"
+			(uuid "8f6723c8-9eb0-4ea8-ad47-9cc7d2d73cb6")
+		)
+		(pin "6"
+			(uuid "256f8a0e-cd67-4f7b-aa45-f4b26f30e5be")
+		)
+		(pin "9"
+			(uuid "7d55bd80-6735-43ba-bf5b-aeb13785f4ef")
+		)
+		(pin "8"
+			(uuid "a904c9ad-8c69-4a88-a81d-349495994dc6")
+		)
+		(pin "11"
+			(uuid "e2508139-5d10-423f-b875-5011f26dc29e")
+		)
+		(pin "10"
+			(uuid "0cfaa0fd-fa87-4efe-8034-5dbeae09bf53")
+		)
+		(pin "13"
+			(uuid "19cf6fe1-3d0a-42d3-ac95-69c322a8b0cb")
+		)
+		(pin "12"
+			(uuid "211282a8-c2e2-41de-a25a-883df5223f43")
+		)
+		(pin "14"
+			(uuid "1f238eed-8719-4998-b032-61566cd278e2")
+		)
+		(pin "7"
+			(uuid "91a64544-e80c-4e42-8a3b-48b64734a3e6")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SN74HCS14DR")
+		(at 101.6 147.32 0)
+		(unit 5)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9ad1ff7-f13b-4fbc-a4ef-8fcda14a9a60")
+		(property "Reference" "U12"
+			(at 102.87 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS14DR"
+			(at 102.87 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1770077278987"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC INVERT SCHMITT 6CH 1IN 14SOIC"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS14DRDKR-ND"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS14DR"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS14DR/12695996"
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 101.6 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "103f8828-fca0-463b-adc5-8c3321c544f5")
+		)
+		(pin "2"
+			(uuid "bf944fc0-3e28-419b-941d-40096067d7aa")
+		)
+		(pin "3"
+			(uuid "718dbd8f-a5df-40f2-8977-529024a6bf45")
+		)
+		(pin "4"
+			(uuid "663530e2-1490-475b-84cb-230ab15d7d2f")
+		)
+		(pin "5"
+			(uuid "8f6723c8-9eb0-4ea8-ad47-9cc7d2d73cb6")
+		)
+		(pin "6"
+			(uuid "256f8a0e-cd67-4f7b-aa45-f4b26f30e5be")
+		)
+		(pin "9"
+			(uuid "7d55bd80-6735-43ba-bf5b-aeb13785f4ef")
+		)
+		(pin "8"
+			(uuid "a904c9ad-8c69-4a88-a81d-349495994dc6")
+		)
+		(pin "11"
+			(uuid "e2508139-5d10-423f-b875-5011f26dc29e")
+		)
+		(pin "10"
+			(uuid "0cfaa0fd-fa87-4efe-8034-5dbeae09bf53")
+		)
+		(pin "13"
+			(uuid "19cf6fe1-3d0a-42d3-ac95-69c322a8b0cb")
+		)
+		(pin "12"
+			(uuid "211282a8-c2e2-41de-a25a-883df5223f43")
+		)
+		(pin "14"
+			(uuid "1f238eed-8719-4998-b032-61566cd278e2")
+		)
+		(pin "7"
+			(uuid "91a64544-e80c-4e42-8a3b-48b64734a3e6")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U12")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SN74HCS14DR")
+		(at 120.65 90.17 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9ad1ff7-f13b-4fbc-a4ef-8fcda14a9a60")
+		(property "Reference" "U12"
+			(at 121.92 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS14DR"
+			(at 121.92 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1770077278987"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC INVERT SCHMITT 6CH 1IN 14SOIC"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS14DRDKR-ND"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS14DR"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS14DR/12695996"
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 120.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 120.65 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17034,6 +18395,276 @@
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
 					(reference "U12")
 					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SN74HCS14DR")
+		(at 102.87 161.29 0)
+		(unit 6)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c9ad1ff7-f13b-4fbc-a4ef-8fcda14a9a60")
+		(property "Reference" "U12"
+			(at 104.14 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SN74HCS14DR"
+			(at 104.14 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74hcs14.pdf?HQS=dis-dk-null-digikeymode-dsf-pf-null-wwe&ts=1770077278987"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "IC INVERT SCHMITT 6CH 1IN 14SOIC"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "296-SN74HCS14DRDKR-ND"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "Texas Instruments"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SN74HCS14DR"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCS14DR/12695996"
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 102.87 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "103f8828-fca0-463b-adc5-8c3321c544f5")
+		)
+		(pin "2"
+			(uuid "bf944fc0-3e28-419b-941d-40096067d7aa")
+		)
+		(pin "3"
+			(uuid "718dbd8f-a5df-40f2-8977-529024a6bf45")
+		)
+		(pin "4"
+			(uuid "663530e2-1490-475b-84cb-230ab15d7d2f")
+		)
+		(pin "5"
+			(uuid "8f6723c8-9eb0-4ea8-ad47-9cc7d2d73cb6")
+		)
+		(pin "6"
+			(uuid "256f8a0e-cd67-4f7b-aa45-f4b26f30e5be")
+		)
+		(pin "9"
+			(uuid "7d55bd80-6735-43ba-bf5b-aeb13785f4ef")
+		)
+		(pin "8"
+			(uuid "a904c9ad-8c69-4a88-a81d-349495994dc6")
+		)
+		(pin "11"
+			(uuid "e2508139-5d10-423f-b875-5011f26dc29e")
+		)
+		(pin "10"
+			(uuid "0cfaa0fd-fa87-4efe-8034-5dbeae09bf53")
+		)
+		(pin "13"
+			(uuid "19cf6fe1-3d0a-42d3-ac95-69c322a8b0cb")
+		)
+		(pin "12"
+			(uuid "211282a8-c2e2-41de-a25a-883df5223f43")
+		)
+		(pin "14"
+			(uuid "1f238eed-8719-4998-b032-61566cd278e2")
+		)
+		(pin "7"
+			(uuid "91a64544-e80c-4e42-8a3b-48b64734a3e6")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U12")
+					(unit 6)
 				)
 			)
 		)
@@ -17118,7 +18749,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 160.02 52.07 0)
+		(at 163.83 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17129,7 +18760,7 @@
 		(fields_autoplaced yes)
 		(uuid "cae4efc1-f6e2-42b7-9bd0-bc7b3d7cfb9e")
 		(property "Reference" "#PWR091"
-			(at 160.02 55.88 0)
+			(at 163.83 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17140,7 +18771,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 160.02 46.99 0)
+			(at 163.83 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17150,7 +18781,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 52.07 0)
+			(at 163.83 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17161,7 +18792,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 52.07 0)
+			(at 163.83 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17172,7 +18803,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 160.02 52.07 0)
+			(at 163.83 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17196,7 +18827,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 100.33 0)
+		(at 163.83 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17206,7 +18837,7 @@
 		(dnp no)
 		(uuid "cb2c99f4-096b-4a07-ad4f-298fd5085402")
 		(property "Reference" "#PWR0111"
-			(at 162.56 106.68 0)
+			(at 163.83 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17217,7 +18848,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.306 104.902 0)
+			(at 163.576 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17227,7 +18858,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 100.33 0)
+			(at 163.83 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17238,7 +18869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 100.33 0)
+			(at 163.83 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17249,7 +18880,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 100.33 0)
+			(at 163.83 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17273,7 +18904,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 283.21 105.41 0)
+		(at 274.32 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17284,7 +18915,7 @@
 		(fields_autoplaced yes)
 		(uuid "ccbb8e95-3951-46d5-a051-7e294404d1d6")
 		(property "Reference" "#PWR020"
-			(at 283.21 109.22 0)
+			(at 274.32 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17295,7 +18926,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 283.21 100.33 0)
+			(at 274.32 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17305,7 +18936,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 283.21 105.41 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17316,7 +18947,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 283.21 105.41 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17327,7 +18958,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 283.21 105.41 0)
+			(at 274.32 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17622,7 +19253,7 @@
 	)
 	(symbol
 		(lib_id "74xx:74HC00")
-		(at 241.3 140.97 0)
+		(at 227.33 152.4 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17633,7 +19264,7 @@
 		(fields_autoplaced yes)
 		(uuid "d146775d-edd1-41c4-8428-1f6a208621a3")
 		(property "Reference" "U19"
-			(at 241.2917 132.08 0)
+			(at 227.3217 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17643,7 +19274,7 @@
 			)
 		)
 		(property "Value" "SN74HC132QDRQ1"
-			(at 241.2917 134.62 0)
+			(at 227.3217 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17653,7 +19284,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-14_3.9x8.7mm_P1.27mm"
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17664,7 +19295,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/gpn/sn74hc00"
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17675,7 +19306,7 @@
 			)
 		)
 		(property "Description" "quad 2-input NAND gate"
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17686,7 +19317,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17697,7 +19328,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17708,7 +19339,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17719,7 +19350,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 241.3 140.97 0)
+			(at 227.33 152.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18014,244 +19645,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 355.6 78.74 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dcbe27ec-5e30-4fbc-b36f-f7f2774ab2aa")
-		(property "Reference" "J10"
-			(at 353.06 77.4699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Shutdown IL"
-			(at 353.06 80.0099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "formula_slug_footprint_library:1054311202 - 2-Pin Molex Nano-fit"
-			(at 355.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/1054311202?display=pdf"
-			(at 355.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 355.6 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi PN" "WM26073CT-ND"
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digi URL" "https://www.digikey.com/en/products/detail/molex/1054311102/9959359"
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG" "Molex"
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFG PN" "1054311102"
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Link" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MFP PN" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PN" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Name" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Type" ""
-			(at 355.6 78.74 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b629a5f2-7e81-4b69-b5f0-c3c2351ba016")
-		)
-		(pin "1"
-			(uuid "e6aac542-65b4-4292-8f73-22b2be5ef72e")
-		)
-		(instances
-			(project "tractive-battery-board"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 161.29 167.64 0)
+		(at 147.32 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18261,7 +19656,7 @@
 		(dnp no)
 		(uuid "dd488522-3581-41e1-8011-3123130e318c")
 		(property "Reference" "C40"
-			(at 156.21 163.068 0)
+			(at 142.24 174.498 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18272,7 +19667,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 156.21 165.608 0)
+			(at 142.24 177.038 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18283,7 +19678,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 162.2552 171.45 0)
+			(at 148.2852 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18294,7 +19689,7 @@
 			)
 		)
 		(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18305,7 +19700,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18316,7 +19711,7 @@
 			)
 		)
 		(property "Digi PN" "1276-1274-1-ND"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18327,7 +19722,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL10A226MP8NUNE/3886932"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18338,7 +19733,7 @@
 			)
 		)
 		(property "MFG" "Samsung Electro-Mechanics"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18349,7 +19744,7 @@
 			)
 		)
 		(property "MFG PN" "CL10A226MP8NUNE"
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18360,7 +19755,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18371,7 +19766,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18382,7 +19777,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18393,7 +19788,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18404,7 +19799,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18415,7 +19810,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18426,7 +19821,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18437,7 +19832,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18448,7 +19843,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18459,7 +19854,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 161.29 167.64 0)
+			(at 147.32 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18801,8 +20196,8 @@
 	)
 	(symbol
 		(lib_id "FS_4_Global_Symbol_Library:SZNUD3124DMT1G")
-		(at 162.56 90.17 0)
-		(unit 2)
+		(at 213.36 91.44 0)
+		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18812,7 +20207,7 @@
 		(fields_autoplaced yes)
 		(uuid "f746e631-e79b-439a-9152-d99be23f372d")
 		(property "Reference" "U14"
-			(at 165.1 88.8999 0)
+			(at 215.9 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18823,7 +20218,7 @@
 			)
 		)
 		(property "Value" "SZNUD3124DMT1G"
-			(at 165.1 91.4399 0)
+			(at 215.9 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18834,7 +20229,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
-			(at 189.484 74.168 0)
+			(at 240.284 75.438 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18846,7 +20241,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nud3124-d.pdf"
-			(at 194.818 79.248 0)
+			(at 245.618 80.518 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18858,7 +20253,7 @@
 			)
 		)
 		(property "Description" "Relay Driver (Dual Case)"
-			(at 179.324 71.628 0)
+			(at 230.124 72.898 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18869,7 +20264,7 @@
 			)
 		)
 		(property "Digi PN" "SZNUD3124DMT1GOSCT-ND"
-			(at 180.594 69.088 0)
+			(at 231.394 70.358 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18880,7 +20275,7 @@
 			)
 		)
 		(property "Digi URL" "https://www.digikey.com/en/products/detail/onsemi/SZNUD3124DMT1G/3063415"
-			(at 206.502 76.708 0)
+			(at 257.302 77.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18891,7 +20286,7 @@
 			)
 		)
 		(property "MFG" "onsemi"
-			(at 170.688 81.788 0)
+			(at 221.488 83.058 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18902,7 +20297,7 @@
 			)
 		)
 		(property "MFG PN" "SZNUD3124DMT1G"
-			(at 176.022 66.548 0)
+			(at 226.822 67.818 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18913,7 +20308,7 @@
 			)
 		)
 		(property "Digikey Link" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18924,7 +20319,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18935,7 +20330,7 @@
 			)
 		)
 		(property "MFP PN" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18946,7 +20341,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18957,7 +20352,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18968,7 +20363,7 @@
 			)
 		)
 		(property "PN" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18979,7 +20374,7 @@
 			)
 		)
 		(property "Part Name" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18990,7 +20385,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19001,7 +20396,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19012,7 +20407,7 @@
 			)
 		)
 		(property "Sim.Type" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19023,7 +20418,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19034,7 +20429,279 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 162.56 90.17 0)
+			(at 213.36 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1a77ce3a-6494-4d10-b227-30a3776d20a9")
+		)
+		(pin "6"
+			(uuid "b38dfbff-7531-4c04-923f-b0e0fbf4b33f")
+		)
+		(pin "1"
+			(uuid "77b6afd5-6f96-4b8c-9629-8c75ee430b5d")
+		)
+		(pin "5"
+			(uuid "39a4931a-6c23-4216-a4b8-8f9d2e780f92")
+		)
+		(pin "3"
+			(uuid "1ae164ce-6b2e-4375-b3e1-4fcc9b236235")
+		)
+		(pin "4"
+			(uuid "d6409a97-111f-416b-8057-046f7e4aad73")
+		)
+		(instances
+			(project "tractive-battery-board"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a244660b-f017-46ea-b4bd-a884ba195722"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "FS_4_Global_Symbol_Library:SZNUD3124DMT1G")
+		(at 163.83 90.17 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f746e631-e79b-439a-9152-d99be23f372d")
+		(property "Reference" "U14"
+			(at 166.37 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SZNUD3124DMT1G"
+			(at 166.37 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SC-74-6_1.55x2.9mm_P0.95mm"
+			(at 190.754 74.168 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/nud3124-d.pdf"
+			(at 196.088 79.248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" "Relay Driver (Dual Case)"
+			(at 180.594 71.628 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi PN" "SZNUD3124DMT1GOSCT-ND"
+			(at 181.864 69.088 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digi URL" "https://www.digikey.com/en/products/detail/onsemi/SZNUD3124DMT1G/3063415"
+			(at 207.772 76.708 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG" "onsemi"
+			(at 171.958 81.788 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFG PN" "SZNUD3124DMT1G"
+			(at 177.292 66.548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Link" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP PN" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Name" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" ""
+			(at 163.83 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 163.83 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
