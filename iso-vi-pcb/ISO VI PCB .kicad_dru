@@ -1,0 +1,49 @@
+(version 1)
+
+# ISO VI PCB - isolation and HV creepage rules
+#
+# Assumptions: tray / tractive input 0-120 V DC working voltage (16 A / 120 V
+# class contactor + motor loop), pollution degree 2, reinforced isolation.
+# The dividers are scaled for 120 V: 499k + 499k / 8.45k gives 1.008 V at
+# 120 V and 1.2 V (ADC full scale) at 143 V. The AMC131M03-Q1 (SOIC-20 DFM) provides
+# >=8 mm creepage internally, so the board must not undercut that: keep every
+# high-side net at least 8 mm from every non-isolated net.
+#
+# Why net classes and not net-name regexes:
+#   KiCad 10's expression parser accepts "A.NetName ~ '...'" and
+#   "A.NetName.Matches('...')" without complaint but they never evaluate true,
+#   so a regex-based rule silently does nothing. Only "==" / "!=" comparisons
+#   and net-class comparisons actually fire (verified with kicad-cli pcb drc).
+#   The high side is therefore expressed as the "HV" net class, assigned by
+#   pattern in the project file (Settings -> Board -> Net Classes):
+#
+#       /HGND  /TRAY_*  /TRAC_*  /PH_*  /HLDO_*
+#       TRAY_AIN  TRAC_AIN  AIN0_N  AIN1_N          (global labels - no slash)
+#       Net-(U1-DCDC_OUT)  Net-(U1-DCDC_CAP)
+#
+#   Everything else is the low side (GND, +3.3V, +12V_GLV, MCU, CAN, ADC logic).
+#   If you add a new net on the isolated side, add its pattern to that list -
+#   the barrier rule only knows about the class, not about names.
+
+# --- 1. Isolation barrier --------------------------------------------------
+# High side to low side: 8 mm, matching the AMC131's own internal barrier.
+# HV-to-HV pairs (for example TRAY_HV to HGND) are not touched by this rule;
+# they are functional insulation and are handled by rule 2.
+(rule "Isolation barrier 8mm"
+	(condition "A.NetClass == 'HV' && B.NetClass != 'HV'")
+	(constraint clearance (min 8mm)))
+
+# --- 2. HV input to its own return ----------------------------------------
+# TRAY_HV / TRAC_HV sit next to HGND in the input connector. This is
+# functional insulation (HGND is the divider return), so IEC 60664-1 PD2 for
+# 100 V gives 1.0 mm of creepage rather than the 8 mm barrier value.
+# Order matters: KiCad applies the last matching rule, so this must stay after
+# rule 1 to relax the clearance for these specific pairs.
+#
+# NOTE: the current J3 (JST XH, 2.50 mm pitch, 1.7 mm pads) has only 0.8 mm
+# between adjacent pins, so DRC is expected to report the two HV-to-HGND pairs
+# until J3 is changed to a wider-pitch terminal block (5.08 mm pitch gives
+# about 3.4 mm between pads).
+(rule "HV input to HGND 1.0mm"
+	(condition "((A.NetName == '/TRAY_HV' || A.NetName == '/TRAC_HV') && B.NetName == '/HGND') || ((B.NetName == '/TRAY_HV' || B.NetName == '/TRAC_HV') && A.NetName == '/HGND')")
+	(constraint clearance (min 1.0mm)))
