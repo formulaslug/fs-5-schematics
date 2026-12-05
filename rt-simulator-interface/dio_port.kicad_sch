@@ -1413,6 +1413,16 @@
 	)
 	(wire
 		(pts
+			(xy 287.02 138.43) (xy 287.02 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "694ba169-a166-4b7e-b5af-c22aeb894207")
+	)
+	(wire
+		(pts
 			(xy 217.17 161.29) (xy 217.17 165.1)
 		)
 		(stroke
@@ -1473,7 +1483,7 @@
 	)
 	(wire
 		(pts
-			(xy 287.02 137.16) (xy 287.02 139.7)
+			(xy 287.02 132.08) (xy 287.02 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1881,8 +1891,9 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 287.02 137.16 0)
+		(lib_id "Device:LED_Small")
+		(at 287.02 135.89 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1890,31 +1901,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4f62e33c-aa54-4efc-82ac-5ca71e427e30")
-		(property "Reference" "#PWR0205"
-			(at 287.02 140.97 0)
-			(hide yes)
+		(uuid "2b0d5778-203b-4fae-b6dd-b0ee25970bff")
+		(property "Reference" "D4"
+			(at 289.56 137.2236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "+12V"
-			(at 287.02 132.08 0)
+		(property "Value" "LED_Small"
+			(at 289.56 134.6836 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 287.02 137.16 0)
+			(at 287.02 135.89 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1925,7 +1936,135 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 287.02 137.16 0)
+			(at 287.02 135.89 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode, small symbol"
+			(at 287.02 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 287.02 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08995394-a985-4cd1-b279-29d4620b60f4")
+		)
+		(pin "2"
+			(uuid "4d9a9625-0d42-4e5f-96f0-0e451e507255")
+		)
+		(instances
+			(project "rt-simulator-interface"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/0dfe57b1-e02c-434a-ac74-9de3d92df8b4"
+					(reference "D8")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/0e8f2b7f-8cbc-49c9-9ac4-b710fa977681"
+					(reference "D9")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/4b180e61-a1f6-4b27-95b9-b37f1b922ad9"
+					(reference "D12")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a5508282-527b-4e4d-aaf4-0b97198c7518"
+					(reference "D13")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/a6ff3840-9080-47c9-b6de-80c6665e3738"
+					(reference "D20")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/aabfe7a9-7825-4a37-8b62-d6fa1d252a6c"
+					(reference "D5")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/b5069a09-0cc5-48f7-a096-b63fba11bca3"
+					(reference "D16")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/ce51f981-6169-4698-a150-21d8ad87a602"
+					(reference "D17")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/e8ef50f6-d1ee-41cd-a5e7-2838de621d95"
+					(reference "D4")
+					(unit 1)
+				)
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/f8024b58-6c3e-4c31-b1d6-a8f5ac02b6a9"
+					(reference "D21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 287.02 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4f62e33c-aa54-4efc-82ac-5ca71e427e30")
+		(property "Reference" "#PWR0205"
+			(at 287.02 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 287.02 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 287.02 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1936,7 +2075,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 287.02 137.16 0)
+			(at 287.02 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2243,7 +2382,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 278.13 149.86 0)
+		(at 275.59 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2254,7 +2393,7 @@
 		(fields_autoplaced yes)
 		(uuid "67c99b96-7563-43a8-806d-6405620e6cdf")
 		(property "Reference" "#PWR08"
-			(at 278.13 153.67 0)
+			(at 275.59 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2265,7 +2404,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 278.13 144.78 0)
+			(at 275.59 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2275,7 +2414,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 278.13 149.86 0)
+			(at 275.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2286,7 +2425,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 278.13 149.86 0)
+			(at 275.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2297,7 +2436,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 278.13 149.86 0)
+			(at 275.59 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2590,6 +2729,7 @@
 	(symbol
 		(lib_id "Device:LED_Small")
 		(at 217.17 158.75 90)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2597,10 +2737,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b2eb6edf-e11d-4310-8cb4-cfb6e0c7ecd5")
 		(property "Reference" "D3"
-			(at 219.71 157.4164 90)
+			(at 219.71 160.0836 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2611,7 +2750,7 @@
 			)
 		)
 		(property "Value" "LED_Small"
-			(at 219.71 159.9564 90)
+			(at 219.71 157.5436 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
