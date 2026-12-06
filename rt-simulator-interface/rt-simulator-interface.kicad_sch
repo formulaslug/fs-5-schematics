@@ -560,6 +560,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Converter_DCDC:R-78B12-2.0"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R-78B12-2.0"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
+				(at 1.27 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2A Step-Down DC/DC-Regulator, 15-32V input, 12V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "dc-dc recom Step-Down DC/DC-Regulator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Converter*DCDC*RECOM*R*78B*2.0*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R-78B12-2.0_0_1"
+				(rectangle
+					(start -5.08 1.905)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "R-78B12-2.0_1_1"
+				(pin power_in line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -4143,6 +4301,18 @@
 		(uuid "7a47f8e2-5b05-43ce-84ee-2832b76379d6")
 	)
 	(rectangle
+		(start 330.2 154.94)
+		(end 374.65 194.31)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "88c5e4d8-de65-4864-8c09-833a9220f63b")
+	)
+	(rectangle
 		(start 309.88 81.28)
 		(end 341.63 146.05)
 		(stroke
@@ -4153,18 +4323,6 @@
 			(type none)
 		)
 		(uuid "93e7c501-68ef-4550-b786-5e6224ec0176")
-	)
-	(rectangle
-		(start 295.91 154.94)
-		(end 364.49 176.53)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "aeebc6fd-5b95-4231-8f16-cc1785d9dd95")
 	)
 	(rectangle
 		(start 381 154.94)
@@ -4240,9 +4398,9 @@
 		)
 		(uuid "8a699ac4-c502-461d-b889-3898ca252f1e")
 	)
-	(text "Power connectors"
+	(text "Power connector\n"
 		(exclude_from_sim no)
-		(at 304.546 153.924 0)
+		(at 338.074 153.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4269,6 +4427,18 @@
 			)
 		)
 		(uuid "d7318bb4-212e-4b43-b87a-a33f8c14e5bc")
+	)
+	(junction
+		(at 346.71 163.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0a74d327-aff3-48ea-b32e-00ef98b4d344")
+	)
+	(junction
+		(at 346.71 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1876fdea-085c-4281-a62e-1c94f94f9834")
 	)
 	(junction
 		(at 161.29 88.9)
@@ -4319,12 +4489,6 @@
 		(uuid "8e6a7f0a-822d-40aa-a8ef-e7ef6eb1b7ad")
 	)
 	(junction
-		(at 309.88 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a8c2a69d-93d5-485d-8d32-ace8cad5db73")
-	)
-	(junction
 		(at 180.34 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4347,12 +4511,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "daeeb61e-8a78-45db-a7a6-f1e54c885ac1")
-	)
-	(junction
-		(at 339.09 162.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2adbb5f-360e-460c-b2d6-3b2239696b3b")
 	)
 	(junction
 		(at 220.98 115.57)
@@ -4756,6 +4914,16 @@
 	)
 	(wire
 		(pts
+			(xy 358.14 182.88) (xy 358.14 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fe95414-dc90-484c-907e-114b8e7f8eac")
+	)
+	(wire
+		(pts
 			(xy 396.24 55.88) (xy 408.94 55.88)
 		)
 		(stroke
@@ -5003,6 +5171,16 @@
 			(type default)
 		)
 		(uuid "32e83998-501c-48c7-becd-ad032bff69d4")
+	)
+	(wire
+		(pts
+			(xy 369.57 173.99) (xy 369.57 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3305cb54-3f5f-495b-bfc4-dbe6d001440e")
 	)
 	(wire
 		(pts
@@ -5256,6 +5434,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 175.26) (xy 350.52 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f2d51dd-064c-447d-8b05-30146404261d")
+	)
+	(wire
+		(pts
 			(xy 220.98 115.57) (xy 236.22 115.57)
 		)
 		(stroke
@@ -5506,16 +5694,6 @@
 	)
 	(wire
 		(pts
-			(xy 313.69 166.37) (xy 309.88 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "678f5b28-bb4b-48fd-99be-f738dc2c37a7")
-	)
-	(wire
-		(pts
 			(xy 311.15 135.89) (xy 318.77 135.89)
 		)
 		(stroke
@@ -5596,6 +5774,16 @@
 	)
 	(wire
 		(pts
+			(xy 342.9 175.26) (xy 346.71 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70db6904-b5a4-4b6a-8279-5430250223e6")
+	)
+	(wire
+		(pts
 			(xy 227.33 151.13) (xy 237.49 151.13)
 		)
 		(stroke
@@ -5633,16 +5821,6 @@
 			(type default)
 		)
 		(uuid "726b8c0f-a82b-4b0f-a7c1-c4f9c48d878e")
-	)
-	(wire
-		(pts
-			(xy 339.09 168.91) (xy 342.9 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "72c6274b-fd9d-4acd-ac16-81ddc2d84300")
 	)
 	(wire
 		(pts
@@ -6086,6 +6264,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 162.56) (xy 346.71 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b1795c6-f20f-48b3-9de0-1fbcf32a2d74")
+	)
+	(wire
+		(pts
 			(xy 157.48 31.75) (xy 166.37 31.75)
 		)
 		(stroke
@@ -6103,6 +6291,16 @@
 			(type default)
 		)
 		(uuid "9dcd3fd8-110e-4a9d-9510-155abf8475c9")
+	)
+	(wire
+		(pts
+			(xy 346.71 177.8) (xy 346.71 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ebfec1e-eab0-433a-aad2-d598db1162ad")
 	)
 	(wire
 		(pts
@@ -6163,6 +6361,16 @@
 			(type default)
 		)
 		(uuid "a3ff507c-f153-4339-9bed-8cfcab5f59f0")
+	)
+	(wire
+		(pts
+			(xy 342.9 177.8) (xy 346.71 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a452e80b-cdbf-4ea8-92a9-40d93c9ec48b")
 	)
 	(wire
 		(pts
@@ -6656,16 +6864,6 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 168.91) (xy 313.69 168.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d523fa14-309f-4f07-85cb-e311b66239fe")
-	)
-	(wire
-		(pts
 			(xy 119.38 115.57) (xy 134.62 115.57)
 		)
 		(stroke
@@ -6786,6 +6984,16 @@
 	)
 	(wire
 		(pts
+			(xy 346.71 175.26) (xy 346.71 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e063e4fe-6e31-4c58-9d54-f6c68bfa3dbb")
+	)
+	(wire
+		(pts
 			(xy 355.6 66.04) (xy 368.3 66.04)
 		)
 		(stroke
@@ -6803,16 +7011,6 @@
 			(type default)
 		)
 		(uuid "e07ace68-749c-4758-91ac-f90f777fe03f")
-	)
-	(wire
-		(pts
-			(xy 339.09 162.56) (xy 339.09 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e193c757-3a3c-43de-a658-e902661287a1")
 	)
 	(wire
 		(pts
@@ -6906,16 +7104,6 @@
 	)
 	(wire
 		(pts
-			(xy 309.88 166.37) (xy 309.88 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb33622f-4ae3-4144-9449-0b8a295a0b2c")
-	)
-	(wire
-		(pts
 			(xy 355.6 53.34) (xy 368.3 53.34)
 		)
 		(stroke
@@ -6963,16 +7151,6 @@
 			(type default)
 		)
 		(uuid "f0c4c2eb-3e74-4b9c-a76a-3251c8dfd6dc")
-	)
-	(wire
-		(pts
-			(xy 342.9 166.37) (xy 339.09 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f345d308-72e2-4b87-9184-cc1f99c08acc")
 	)
 	(wire
 		(pts
@@ -7053,6 +7231,16 @@
 			(type default)
 		)
 		(uuid "f9ffbe63-0ab8-45dd-97db-7d2ae9a8ce64")
+	)
+	(wire
+		(pts
+			(xy 369.57 175.26) (xy 365.76 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "faf8f15b-a819-42c8-8d70-b9642527de59")
 	)
 	(wire
 		(pts
@@ -10494,8 +10682,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 318.77 166.37 0)
+		(lib_id "power:+12V")
+		(at 369.57 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10504,31 +10692,30 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "31505676-8b80-4e8b-9dc2-8d2cf3035f5a")
-		(property "Reference" "J1"
-			(at 321.31 166.3699 0)
+		(uuid "366eb847-c2a2-4cc7-be01-89492290a089")
+		(property "Reference" "#PWR011"
+			(at 369.57 177.8 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x02"
-			(at 321.31 168.9099 0)
+		(property "Value" "+12V"
+			(at 369.57 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 318.77 166.37 0)
+			(at 369.57 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10539,7 +10726,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 318.77 166.37 0)
+			(at 369.57 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10549,90 +10736,8 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 318.77 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9769f240-b212-4193-86e2-4d0327d7ca4b")
-		)
-		(pin "1"
-			(uuid "8a000936-cf29-4b54-8446-bbf6d0341f47")
-		)
-		(instances
-			(project "rt-simulator-interface"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 339.09 162.56 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34a92c7c-7006-43a8-b52c-8b5a9ae91548")
-		(property "Reference" "#FLG03"
-			(at 340.995 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 342.9 162.5599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 339.09 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 339.09 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 339.09 162.56 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 369.57 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10643,12 +10748,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7bd61225-12ba-4b56-b076-f6793801a1bd")
+			(uuid "e8b84283-b92e-4cb7-9bee-b61379b6edb0")
 		)
 		(instances
 			(project "rt-simulator-interface"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#FLG03")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -11163,8 +11268,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 339.09 162.56 0)
+		(lib_id "power:PWR_FLAG")
+		(at 346.71 163.83 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11172,9 +11277,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "51601b70-7284-4fd6-9d07-45a1dd39de77")
-		(property "Reference" "#PWR011"
-			(at 339.09 166.37 0)
+		(fields_autoplaced yes)
+		(uuid "51143081-4452-4cbc-9fb5-5ecfbc3b205d")
+		(property "Reference" "#FLG04"
+			(at 344.805 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11184,18 +11290,19 @@
 				)
 			)
 		)
-		(property "Value" "+12V"
-			(at 339.09 158.75 0)
+		(property "Value" "PWR_FLAG"
+			(at 342.9 163.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 339.09 162.56 0)
+			(at 346.71 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11206,7 +11313,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 339.09 162.56 0)
+			(at 346.71 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11216,8 +11323,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 339.09 162.56 0)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 346.71 163.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11228,12 +11335,170 @@
 			)
 		)
 		(pin "1"
-			(uuid "636f3457-5195-4736-8598-3b4c626cf146")
+			(uuid "855cde82-c3b5-44de-852d-24e627c9693f")
 		)
 		(instances
 			(project "rt-simulator-interface"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#PWR011")
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 346.71 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52ef07a0-b62d-4beb-bf9f-e4a74496667e")
+		(property "Reference" "#PWR028"
+			(at 346.71 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 346.71 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 346.71 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 346.71 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4abf0ded-faba-4771-8934-ad92eac3da39")
+		)
+		(instances
+			(project "rt-simulator-interface"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 337.82 175.26 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59424ad5-7ab4-400c-aa20-582216e7e5b2")
+		(property "Reference" "J48"
+			(at 337.82 169.418 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 337.82 171.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 337.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 337.82 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4d48b2ac-6fa7-42c1-91a7-f960018f6e72")
+		)
+		(pin "1"
+			(uuid "59514c12-02bb-40a6-96ca-bc65d0bd98a4")
+		)
+		(instances
+			(project "rt-simulator-interface"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "J48")
 					(unit 1)
 				)
 			)
@@ -11496,161 +11761,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 309.88 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f1a1484-36a3-4adf-81c6-8cdf05e106a7")
-		(property "Reference" "#PWR0182"
-			(at 309.88 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 309.88 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 309.88 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 309.88 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd087ae9-aa61-44df-962d-c03ca1c30c72")
-		)
-		(instances
-			(project "rt-simulator-interface"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#PWR0182")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 309.88 162.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "627e9558-083e-475d-abd3-015abf3953a1")
-		(property "Reference" "#PWR012"
-			(at 309.88 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+30V"
-			(at 309.88 158.496 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 309.88 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 309.88 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 309.88 162.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13a637ea-5c35-49b3-8f3b-684cb704f86e")
-		)
-		(instances
-			(project "rt-simulator-interface"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 374.65 139.7 0)
 		(unit 1)
 		(body_style 1)
@@ -11854,8 +11964,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 309.88 162.56 270)
+		(lib_id "power:+12V")
+		(at 346.71 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11863,10 +11973,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6e222c10-98e6-427e-8f9c-bd51e92ea9c7")
-		(property "Reference" "#FLG04"
-			(at 311.785 162.56 0)
+		(uuid "72a62e5d-67bc-4228-a76f-401026ac0a19")
+		(property "Reference" "#PWR012"
+			(at 346.71 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11876,19 +11985,18 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 313.69 162.5599 90)
+		(property "Value" "+30V"
+			(at 346.71 158.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 309.88 162.56 0)
+			(at 346.71 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11899,7 +12007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 309.88 162.56 0)
+			(at 346.71 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11909,8 +12017,8 @@
 				)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 309.88 162.56 0)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 346.71 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11921,12 +12029,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f1b5ba98-3a62-40ef-b6ac-badd35a5f84a")
+			(uuid "43cc4fcb-bcf2-4aa8-958a-65c9d7cc46b7")
 		)
 		(instances
 			(project "rt-simulator-interface"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#FLG04")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -12901,6 +13009,84 @@
 			(project "rt-simulator-interface"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 358.14 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0b44a80-a272-494c-b938-eb791df2d544")
+		(property "Reference" "#PWR027"
+			(at 358.14 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 358.14 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 358.14 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 358.14 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b723dcbd-4200-4256-92a6-4c98243db1d5")
+		)
+		(instances
+			(project "rt-simulator-interface"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -13918,84 +14104,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 339.09 168.91 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d267eba4-1ad0-4299-9b3b-84bb848747e8")
-		(property "Reference" "#PWR0181"
-			(at 339.09 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 339.09 173.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 339.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 339.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 339.09 168.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e0f9b68-33f1-46f7-a6b7-9b7ca07c2c3a")
-		)
-		(instances
-			(project "rt-simulator-interface"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "#PWR0181")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x05_Counter_Clockwise")
 		(at 125.73 156.21 0)
 		(unit 1)
@@ -14340,88 +14448,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x02")
-		(at 347.98 166.37 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ee8c7a61-ffee-45d7-9987-5987ca9d7f64")
-		(property "Reference" "J2"
-			(at 350.52 166.3699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02"
-			(at 350.52 168.9099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 347.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 347.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 347.98 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7063074a-20cb-477b-be59-5408c12ea95c")
-		)
-		(pin "1"
-			(uuid "282a98d6-2e79-482a-b4d4-968d708fd0fb")
-		)
-		(instances
-			(project "rt-simulator-interface"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 257.81 115.57 0)
 		(unit 1)
@@ -14493,6 +14519,91 @@
 			(project "rt-simulator-interface"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Converter_DCDC:R-78B12-2.0")
+		(at 358.14 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6074610-b860-433b-88b5-a15b9c3a995c")
+		(property "Reference" "U6"
+			(at 358.14 168.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R-78B12-2.0"
+			(at 358.14 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Converter_DCDC:Converter_DCDC_RECOM_R-78B-2.0_THT"
+			(at 359.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.recom-power.com/pdf/Innoline/R-78Bxx-2.0.pdf"
+			(at 358.14 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "2A Step-Down DC/DC-Regulator, 15-32V input, 12V fixed Output Voltage, LM78xx replacement, -40°C to +85°C, SIP3"
+			(at 358.14 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "193c1e0d-8444-4ab3-a75f-a82def696f6a")
+		)
+		(pin "2"
+			(uuid "cadc394d-9c7e-4139-8bf9-adcebc6ca7da")
+		)
+		(pin "3"
+			(uuid "80bdec3c-ca47-4133-b006-dafb8c134976")
+		)
+		(instances
+			(project "rt-simulator-interface"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "U6")
 					(unit 1)
 				)
 			)
