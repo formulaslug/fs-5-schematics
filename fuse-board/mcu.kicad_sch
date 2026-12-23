@@ -4808,16 +4808,6 @@
 		)
 		(uuid "8c097271-1706-4b9b-97f7-a3557864e5a2")
 	)
-	(text "add dcdc control"
-		(exclude_from_sim no)
-		(at 93.726 176.276 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "98dcbee2-95e9-44d4-a689-2a2b63dfd162")
-	)
 	(text "24MHz"
 		(exclude_from_sim no)
 		(at 54.102 67.31 0)
@@ -4837,16 +4827,6 @@
 			)
 		)
 		(uuid "dbf37662-daef-4a04-9dd4-2942a4f98e73")
-	)
-	(text "add DCDC control"
-		(exclude_from_sim no)
-		(at 122.428 190.754 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "f7a5dc02-4bd4-47a7-918e-c6f13c205e46")
 	)
 	(junction
 		(at 116.84 26.67)
@@ -6118,6 +6098,16 @@
 	)
 	(wire
 		(pts
+			(xy 120.65 76.2) (xy 119.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a832ae2f-5427-4f2a-b593-2d1e83b2b8f9")
+	)
+	(wire
+		(pts
 			(xy 171.45 99.06) (xy 175.26 99.06)
 		)
 		(stroke
@@ -7251,6 +7241,17 @@
 			(justify right)
 		)
 		(uuid "3c31313e-6e28-4e45-ab64-bd1eae77508e")
+	)
+	(hierarchical_label "DCDC_EN"
+		(shape output)
+		(at 120.65 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3ceb3714-f9e2-4607-8b43-507f04b4a291")
 	)
 	(hierarchical_label "PEBTBB_IMON"
 		(shape input)

@@ -4232,6 +4232,16 @@
 	)
 	(wire
 		(pts
+			(xy 45.72 194.31) (xy 48.26 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30c974fd-bb88-4a92-b410-b66006f4a5e1")
+	)
+	(wire
+		(pts
 			(xy 86.36 149.86) (xy 102.87 149.86)
 		)
 		(stroke
@@ -4819,6 +4829,16 @@
 			(type default)
 		)
 		(uuid "8b0bc9f4-e5ab-4994-8e0e-a2a79dfa430f")
+	)
+	(wire
+		(pts
+			(xy 34.29 24.13) (xy 35.56 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e1bd85a-8947-4e59-a18a-df274b0f272a")
 	)
 	(wire
 		(pts
@@ -5791,6 +5811,30 @@
 			)
 		)
 	)
+	(global_label "DCDC_EN"
+		(shape output)
+		(at 48.26 194.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3c4412d3-aac2-4137-a410-47547d239c8a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.7723 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "Jetson_To_DSR"
 		(shape input)
 		(at 128.27 74.93 0)
@@ -5900,6 +5944,30 @@
 		(uuid "8e7d4b38-9b61-4b55-a2d0-b621add1799a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 29.5514 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "DCDC_EN"
+		(shape input)
+		(at 34.29 24.13 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b7845122-3adc-4c0d-9a50-15fd1056a749")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.7777 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11301,7 +11369,7 @@
 	)
 	(sheet
 		(at 19.05 109.22)
-		(size 26.67 85.09)
+		(size 26.67 87.63)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -11327,7 +11395,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 19.05 194.8946 0)
+			(at 19.05 197.4346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11620,6 +11688,16 @@
 		(pin "VCU_PG" input
 			(at 45.72 142.24 0)
 			(uuid "7c20f033-2a3f-4517-95f1-c6f6fe72596f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DCDC_EN" output
+			(at 45.72 194.31 0)
+			(uuid "c52596f6-7873-4ac5-bb12-6905e779bb43")
 			(effects
 				(font
 					(size 1.27 1.27)
