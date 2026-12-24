@@ -63,7 +63,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -113,7 +113,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -647,195 +647,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_US"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "R"
-				(at 2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_US"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 1.016 -0.254 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Resistor, US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "R res resistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "R_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_US_0_1"
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.286) (xy 1.016 1.905) (xy 0 1.524) (xy -1.016 1.143) (xy 0 0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0.762) (xy 1.016 0.381) (xy 0 0) (xy -1.016 -0.381) (xy 0 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -0.762) (xy 1.016 -1.143) (xy 0 -1.524) (xy -1.016 -1.905) (xy 0 -2.286)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.286) (xy 0 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_US_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:Thermistor_US"
 			(pin_numbers
 				(hide yes)
@@ -1299,7 +1110,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 -15.24 90)
 					(length 2.54)
 					(name "GNDP"
@@ -1335,7 +1146,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin power_in line
 					(at 0 12.7 270)
 					(length 2.54)
 					(name "VCCP"
@@ -1353,7 +1164,7 @@
 						)
 					)
 				)
-				(pin input line
+				(pin passive line
 					(at 10.16 2.54 180)
 					(length 2.54)
 					(name "HB"
@@ -1371,7 +1182,7 @@
 						)
 					)
 				)
-				(pin power_out line
+				(pin output line
 					(at 10.16 5.08 180)
 					(length 2.54)
 					(name "HO"
@@ -1389,7 +1200,7 @@
 						)
 					)
 				)
-				(pin power_in line
+				(pin passive line
 					(at 10.16 7.62 180)
 					(length 2.54)
 					(name "HS"
@@ -1597,6 +1408,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "ISNS\nMin V: -6.5V\nMax V: 6.5V\n"
 		(exclude_from_sim no)
@@ -1627,6 +1553,16 @@
 			)
 		)
 		(uuid "c51acf43-c332-46f8-9c11-3cdc19c4da66")
+	)
+	(text "Need effective 2.21uF?"
+		(exclude_from_sim no)
+		(at 193.802 93.218 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "d74629d5-0c4b-4915-a8b7-c36b8efc033a")
 	)
 	(text "VCCP\n(min based on UVLO specs)\nUVLO Rising : 7.5V nom\nUVLO Falling : 6.8 nom\nnom 15V\nmax 18.5V\n\n"
 		(exclude_from_sim no)
@@ -1671,6 +1607,12 @@
 		(uuid "0d25dd4d-2424-4307-8e51-3c14cace53a1")
 	)
 	(junction
+		(at 156.21 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "26eb5fb5-3682-4e57-8e20-7a4567b711d9")
+	)
+	(junction
 		(at 96.52 168.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1681,6 +1623,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "378369e3-238f-4ac7-a1cb-62bba9c85953")
+	)
+	(junction
+		(at 151.13 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ae75303-c370-46f2-bd4e-8c813cea52c9")
 	)
 	(junction
 		(at 35.56 168.91)
@@ -1695,7 +1643,7 @@
 		(uuid "658965fd-94ae-48cc-99c3-68d0a6699afa")
 	)
 	(junction
-		(at 88.9 95.25)
+		(at 102.87 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "729c4320-d3e8-4bf8-b3fa-60fef75d3ef5")
@@ -1749,7 +1697,7 @@
 		(uuid "bf2f9caf-63ff-42ab-b558-d7b25b61a5ce")
 	)
 	(junction
-		(at 83.82 107.95)
+		(at 97.79 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ccb84066-9b28-41a6-ae1a-1652dc5dd182")
@@ -1765,6 +1713,22 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df6b4198-82f1-4482-9603-fcc3cf5ca271")
+	)
+	(junction
+		(at 129.54 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f03134e5-390a-4e06-a490-f790ae6a0a7c")
+	)
+	(wire
+		(pts
+			(xy 156.21 105.41) (xy 158.75 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00317e76-e5cb-4701-8158-5be15f0ee27d")
 	)
 	(wire
 		(pts
@@ -1808,17 +1772,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 71.12) (xy 88.9 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14241942-56ee-4a40-a296-d3861dad28da")
-	)
-	(wire
-		(pts
-			(xy 116.84 90.17) (xy 125.73 90.17)
+			(xy 121.92 90.17) (xy 125.73 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1828,7 +1782,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 105.41) (xy 83.82 107.95)
+			(xy 97.79 105.41) (xy 97.79 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1858,7 +1812,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 107.95) (xy 83.82 107.95)
+			(xy 102.87 107.95) (xy 97.79 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1868,7 +1822,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 95.25) (xy 125.73 95.25)
+			(xy 102.87 95.25) (xy 125.73 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1928,6 +1882,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 78.74) (xy 102.87 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34510247-5424-4ed0-9a27-e68e17372a98")
+	)
+	(wire
+		(pts
 			(xy 123.19 115.57) (xy 135.89 115.57)
 		)
 		(stroke
@@ -1938,13 +1902,23 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 100.33) (xy 83.82 95.25)
+			(xy 97.79 100.33) (xy 97.79 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3e82f123-eb37-4357-856e-8a46eb5d21c2")
+	)
+	(wire
+		(pts
+			(xy 102.87 104.14) (xy 102.87 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43a7b74c-5233-4adf-ba62-d98d819df8ce")
 	)
 	(wire
 		(pts
@@ -1998,6 +1972,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 78.74) (xy 102.87 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c16cb0d-1ae3-4c80-8b79-c2ca156c1ddf")
+	)
+	(wire
+		(pts
 			(xy 22.86 168.91) (xy 29.21 168.91)
 		)
 		(stroke
@@ -2015,16 +1999,6 @@
 			(type default)
 		)
 		(uuid "5d23b1eb-cb72-4799-9b4d-caff1cd273db")
-	)
-	(wire
-		(pts
-			(xy 88.9 87.63) (xy 88.9 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "632c2e4b-cb02-4174-ab36-7a6b90f75a23")
 	)
 	(wire
 		(pts
@@ -2108,7 +2082,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 105.41) (xy 153.67 105.41)
+			(xy 151.13 105.41) (xy 156.21 105.41)
 		)
 		(stroke
 			(width 0)
@@ -2138,16 +2112,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 95.25) (xy 88.9 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "86b5ab3a-c935-46fe-bc09-d957863622c6")
-	)
-	(wire
-		(pts
 			(xy 71.12 165.1) (xy 71.12 168.91)
 		)
 		(stroke
@@ -2168,7 +2132,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 107.95) (xy 88.9 105.41)
+			(xy 102.87 95.25) (xy 102.87 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2215,6 +2179,16 @@
 			(type default)
 		)
 		(uuid "909aee17-4929-4814-a683-8089ed683de8")
+	)
+	(wire
+		(pts
+			(xy 156.21 105.41) (xy 156.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2049467-e9b1-4b3b-8a7b-e5ca4859ecd7")
 	)
 	(wire
 		(pts
@@ -2318,16 +2292,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 92.71) (xy 88.9 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b146995b-b4e2-4052-a92a-361a881a94fc")
-	)
-	(wire
-		(pts
 			(xy 101.6 177.8) (xy 101.6 181.61)
 		)
 		(stroke
@@ -2408,16 +2372,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 78.74) (xy 88.9 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9a6b69f-2655-4143-b47e-a90aa642e6c5")
-	)
-	(wire
-		(pts
 			(xy 35.56 168.91) (xy 35.56 172.72)
 		)
 		(stroke
@@ -2428,13 +2382,23 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 95.25) (xy 88.9 95.25)
+			(xy 97.79 95.25) (xy 102.87 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cd2e93cd-da21-4c74-967a-fb66d4ab4549")
+	)
+	(wire
+		(pts
+			(xy 102.87 92.71) (xy 102.87 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced9fdb1-fc8e-40b8-aea6-cfdd8858c3c0")
 	)
 	(wire
 		(pts
@@ -2448,7 +2412,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 107.95) (xy 83.82 109.22)
+			(xy 97.79 107.95) (xy 97.79 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2465,6 +2429,16 @@
 			(type default)
 		)
 		(uuid "d50ea076-3a81-4bf8-8e8f-d0ea45b00608")
+	)
+	(wire
+		(pts
+			(xy 102.87 85.09) (xy 102.87 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d627b5d0-98ce-49ca-9c1e-38b519b22116")
 	)
 	(wire
 		(pts
@@ -2488,13 +2462,13 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12) (xy 88.9 73.66)
+			(xy 151.13 115.57) (xy 156.21 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e66c6294-f293-4860-b61c-0f131dc670f7")
+		(uuid "e652356b-9ccb-433e-9a35-46ef40484af8")
 	)
 	(wire
 		(pts
@@ -2525,6 +2499,16 @@
 			(type default)
 		)
 		(uuid "ee2265da-57ab-4b9a-97d6-759a9aad7682")
+	)
+	(wire
+		(pts
+			(xy 156.21 114.3) (xy 156.21 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f747b998-8306-418d-b476-4c0401679721")
 	)
 	(global_label "LL"
 		(shape input)
@@ -2816,7 +2800,7 @@
 	)
 	(hierarchical_label "ISNS"
 		(shape input)
-		(at 153.67 105.41 0)
+		(at 158.75 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2871,7 +2855,7 @@
 	)
 	(hierarchical_label "BLK"
 		(shape input)
-		(at 87.63 71.12 180)
+		(at 101.6 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2893,7 +2877,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 116.84 90.17 0)
+		(at 121.92 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2902,8 +2886,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04679ed9-0c62-49aa-b021-0ca03ad3bcee")
-		(property "Reference" "#PWR024"
-			(at 116.84 95.25 0)
+		(property "Reference" "#PWR021"
+			(at 121.92 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2914,7 +2898,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 116.713 93.98 0)
+			(at 121.793 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2924,7 +2908,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 116.84 91.44 0)
+			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2935,7 +2919,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 91.44 0)
+			(at 121.92 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2946,7 +2930,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 116.84 90.17 0)
+			(at 121.92 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2962,7 +2946,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR024")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -2970,7 +2954,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 88.9 83.82 0)
+		(at 102.87 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2978,9 +2962,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1e99af7e-0aa3-4f2d-9f95-d51ca37d47c3")
-		(property "Reference" "R21"
-			(at 91.44 82.5499 0)
+		(fields_autoplaced yes)
+		(uuid "054039ed-8e9a-4377-9581-80350f40b812")
+		(property "Reference" "R40"
+			(at 105.41 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2990,8 +2975,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "665k"
-			(at 91.44 85.0899 0)
+		(property "Value" "40.2k"
+			(at 105.41 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3001,8 +2986,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 88.9 83.82 0)
+		(property "Footprint" ""
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3012,8 +2997,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 88.9 83.82 0)
+		(property "Datasheet" "~"
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3024,7 +3009,7 @@
 			)
 		)
 		(property "Description" "Resistor, small US symbol"
-			(at 88.9 83.82 0)
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3035,7 +3020,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 88.9 83.82 0)
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3046,7 +3031,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 88.9 83.82 0)
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +3042,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 88.9 83.82 0)
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3068,7 +3053,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 88.9 83.82 0)
+			(at 102.87 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,23 +3064,23 @@
 			)
 		)
 		(pin "2"
-			(uuid "376cc00e-0dac-4010-a55a-ee4c3c09a79c")
+			(uuid "93b38866-f314-4c50-ab76-f46ea40e0518")
 		)
 		(pin "1"
-			(uuid "020d86de-21d9-41ba-84e6-4a9f7fabaa36")
+			(uuid "7da3daf1-c3d1-4053-ac72-6e9b4970ba2c")
 		)
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R21")
+					(reference "R40")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 96.52 175.26 0)
+		(lib_id "Device:R_Small_US")
+		(at 156.21 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3103,9 +3088,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2fc1e0bd-8020-4279-9ee0-82e5a20b234b")
-		(property "Reference" "C49"
-			(at 90.932 173.736 0)
+		(fields_autoplaced yes)
+		(uuid "05631e23-8904-44ff-a2d5-f30bcd20d0d2")
+		(property "Reference" "R41"
+			(at 158.75 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3115,8 +3101,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100pF"
-			(at 89.662 177.038 0)
+		(property "Value" "576"
+			(at 158.75 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3126,8 +3112,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 96.52 175.26 0)
+		(property "Footprint" ""
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3137,8 +3123,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 96.52 175.26 0)
+		(property "Datasheet" "~"
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3148,8 +3134,8 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 96.52 175.26 0)
+		(property "Description" "Resistor, small US symbol"
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3160,7 +3146,7 @@
 			)
 		)
 		(property "Digikey Part Number" ""
-			(at 96.52 175.26 0)
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3171,7 +3157,7 @@
 			)
 		)
 		(property "Digikey URL" ""
-			(at 96.52 175.26 0)
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,7 +3168,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 96.52 175.26 0)
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3193,7 +3179,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 96.52 175.26 0)
+			(at 156.21 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3204,15 +3190,141 @@
 			)
 		)
 		(pin "2"
-			(uuid "f6add5fe-2b94-480c-9e3f-5eefa324af1c")
+			(uuid "e76ed317-14f7-43ad-8264-931c48c57a0a")
 		)
 		(pin "1"
-			(uuid "0542b186-96fe-44e9-b503-2194992b8977")
+			(uuid "2724c117-dab7-43c4-9113-aa7e5c73066d")
 		)
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C49")
+					(reference "R41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 102.87 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a12ca55-d236-4f64-b524-90f7f38d75cc")
+		(property "Reference" "R39"
+			(at 105.41 88.8999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2Meg"
+			(at 105.41 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" ""
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 102.87 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "edf42c14-eebd-465f-bbf9-b4e54fd9251a")
+		)
+		(pin "1"
+			(uuid "3b1c6ab1-80d4-4457-92f0-afc7fe7b5cc0")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
+					(reference "R39")
 					(unit 1)
 				)
 			)
@@ -3229,7 +3341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44653a5e-01ce-4f08-8c01-fa5f4df03ce8")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR020"
 			(at 101.6 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -3289,7 +3401,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR015")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -3306,7 +3418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "529c5e4e-8b95-49b6-8628-342ba5b6d99a")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR022"
 			(at 129.54 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3366,7 +3478,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR016")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -3383,7 +3495,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5432ad59-bac5-417b-a8ab-1ebf9602dd99")
-		(property "Reference" "C47"
+		(property "Reference" "C26"
 			(at 60.452 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3438,7 +3550,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-16412-1-ND"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3449,7 +3561,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM1885C2A221FA16D/7363156?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4CrzrKRHKAGAVnLZAHZ%2Bschz4AOcvzAQAugQAOAFyggAyooBOASwB2AcxABfAtQ61W0EMkjps%2BIqRDVTAAnkAxEHJBKVAVR0tRQB5FABZHDQsAFcNHCMCAFpqBCsoTWj7YkgyLj5WGWMQRIhLa1tcAmyyc1FCovhLLQATFRLRBWVIED5FAE95eO6%2BAEd%2BlSNDIA"
 			(at 66.04 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3491,132 +3603,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 88.9 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "59e4a1e2-ea02-4b27-a4a3-3a90568ec0d5")
-		(property "Reference" "R20"
-			(at 91.44 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "665k"
-			(at 91.44 77.4699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" ""
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" ""
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 88.9 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "31832c16-fa38-4f6c-9d80-1afab4010f40")
-		)
-		(pin "1"
-			(uuid "4dc2e300-2aaf-46c8-bbe1-0799baeec8b8")
-		)
-		(instances
-			(project "llc-prototype"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R20")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -3633,7 +3620,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5d6cae07-3926-4eef-9f3d-63f7a9fa78dc")
-		(property "Reference" "R17"
+		(property "Reference" "R34"
 			(at 38.1 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3644,7 +3631,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "178k"
+		(property "Value" "174k"
 			(at 38.1 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3655,7 +3642,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 35.56 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -3741,7 +3728,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R17")
+					(reference "R34")
 					(unit 1)
 				)
 			)
@@ -3759,7 +3746,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e6f6000-6664-47ef-910d-87aefdaf2424")
-		(property "Reference" "D11"
+		(property "Reference" "D14"
 			(at 172.72 99.0599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3770,7 +3757,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "STPS2150A"
+		(property "Value" "SS10200FL_R1_00001"
 			(at 172.72 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3781,7 +3768,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3836,7 +3823,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "497-2467-1-ND"
+		(property "Digikey Part Number" "3757-SS10200FL_R1_00001CT-ND"
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3847,7 +3834,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/stmicroelectronics/STPS2150A/603492?s=N4IgjCBcoEwAwHYLRABwC5RAVQHYEt0B5AMwFkBTAQwGcBXAJwpABoQ6sA1VkAWyoAeWMAFY4IAL5sAtDCigAxlHQM6FNgHsoAbRABOHiJABdCVJAA2eSHwATLPCQ8MWPIVKVajZm3QBPVGZIEFsaJTMgA&_gl=1*1exy58k*_up*MQ..&gclid=Cj0KCQjwsMLSBhD9ARIsAIpUTDqn3ZWwTn9PhU43E0MsZzIMmkmM5QxQBzprBcsLf3AYVLb0VQ8Kni0aAovbEALw_wcB&gclsrc=aw.ds"
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/panjit-international-inc/SS10200FL-R1-00001/14660259?s=N4IgjCBcoKwOwAYqgMZQGYEMA2BnApgDQgD2UA2iACwIIDMcAHCALrEAOALlCAMqcAnAJYA7AOYgAvsQBMCOBGgguPAKoihnAPLoAsvky4ArgPwhiRngDVzIALaiecpNJABaGchBpIgo0VIKEBhbAE5WVzdwpR8-ALJISjpbCBZJdKA"
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3858,7 +3845,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "STMicroelectronics"
+		(property "Manufacturer" ""
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3869,7 +3856,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "STPS2150A"
+		(property "Manufacturer Part Number" ""
 			(at 170.18 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3889,7 +3876,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "D11")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -3906,7 +3893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6147feb8-b7b7-4278-907d-0a67e7e6f8f3")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR023"
 			(at 135.89 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -3966,7 +3953,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR017")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -3984,7 +3971,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7708a978-8e71-4155-8167-baf6bebdf50f")
-		(property "Reference" "R16"
+		(property "Reference" "R33"
 			(at 38.1 161.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3995,7 +3982,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "464k"
+		(property "Value" "493k"
 			(at 38.1 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4006,7 +3993,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 35.56 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4039,6 +4026,50 @@
 				)
 			)
 		)
+		(property "Digikey Part Number" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 35.56 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b9f2b3ce-105b-46df-8dc8-f2f80d31bde4")
 		)
@@ -4048,7 +4079,132 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R16")
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 96.52 175.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b784b90-31c2-4769-934f-da47aa2464db")
+		(property "Reference" "C27"
+			(at 90.932 173.736 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100pF"
+			(at 89.662 177.038 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "490-4771-1-ND"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM1885C2A101JA16D/1641645?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4CrzrKRHKAGAVnLZAHZ%2Bschz4AOcvzAQAugQAOAFyggAyooBOASwB2AcxABfAtQ61W0EMkjps%2BIqXAcOAAnkAxEHJBKVAVR0tRQB5FABZHDQsAFcNHCMCAFpqBCsoTWj7YkgyLj5WGWMQRIhLa1tcAmyyc1FCovhLLQATFRLRBWVIED5FAE95eO6%2BAEd%2BlSNDIA"
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 96.52 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2676b6a9-7b5d-459a-aacc-2966ee3c1908")
+		)
+		(pin "1"
+			(uuid "9ed023b4-0f86-47b7-9f67-1c1871d5ba25")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -4065,7 +4221,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "87b72149-da10-40b4-9e09-a75b87847a05")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR018"
 			(at 71.12 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -4125,7 +4281,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR013")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -4142,7 +4298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "885619fa-e4b6-419d-bdd5-278525897102")
-		(property "Reference" "C52"
+		(property "Reference" "C31"
 			(at 145.542 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4197,7 +4353,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-4771-1-ND"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4208,7 +4364,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM1885C2A101JA16D/1641645?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4CrzrKRHKAGAVnLZAHZ%2Bschz4AOcvzAQAugQAOAFyggAyooBOASwB2AcxABfAtQ61W0EMkjps%2BIqXAcOAAnkAxEHJBKVAVR0tRQB5FABZHDQsAFcNHCMCAFpqBCsoTWj7YkgyLj5WGWMQRIhLa1tcAmyyc1FCovhLLQATFRLRBWVIED5FAE95eO6%2BAEd%2BlSNDIA"
 			(at 151.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4250,7 +4406,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C52")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -4267,7 +4423,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9054ed55-b1b1-423e-a28c-2239d1c527e4")
-		(property "Reference" "R19"
+		(property "Reference" "R36"
 			(at 73.66 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4278,7 +4434,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "102k"
 			(at 73.66 176.5299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4289,7 +4445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 71.12 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4375,7 +4531,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R19")
+					(reference "R36")
 					(unit 1)
 				)
 			)
@@ -4392,7 +4548,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "97a42649-be08-4436-866e-2a0b9594ae5e")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR017"
 			(at 35.56 186.69 0)
 			(hide yes)
 			(show_name no)
@@ -4452,132 +4608,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_US")
-		(at 88.9 101.6 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ae9488b3-0940-43dd-a48b-3899cfc480ee")
-		(property "Reference" "R23"
-			(at 91.44 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "36.5k"
-			(at 91.44 102.8699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 89.916 101.854 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, US symbol"
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" ""
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" ""
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 88.9 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f476ebcb-326a-469a-acc1-503b5bf43511")
-		)
-		(pin "1"
-			(uuid "8ddc30f9-801d-42b6-a077-1aad4eeb2e76")
-		)
-		(instances
-			(project "llc-prototype"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R23")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -4593,9 +4624,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "ba8e49b2-af2b-42e3-8b55-7fc3f7a579b8")
-		(property "Reference" "D10"
-			(at 106.172 160.782 90)
+		(property "Reference" "D13"
+			(at 114.3 161.2899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4605,8 +4637,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "15V"
-			(at 106.172 163.068 90)
+		(property "Value" "15V MMSZ5245BT1G"
+			(at 114.3 163.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4660,7 +4692,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/onsemi/MMSZ5245BT1G/919762?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2uAKwAEAaiALrEAOALlCAKoB2AlmwDy6ALL5MuAK4AnfCAC%2BioA&_gl=1*l5mwgd*_up*MQ..*_gs*MQ..&gclid=Cj0KCQjwsMLSBhD9ARIsAIpUTDqn3ZWwTn9PhU43E0MsZzIMmkmM5QxQBzprBcsLf3AYVLb0VQ8Kni0aAovbEALw_wcB&gclsrc=aw.ds"
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/onsemi/MMSZ5245BT1G/919762?s=N4IgjCBcoJwEwAYqgA4BcogKoDsCWaA8gGYCyApgIYDOArgE7kgA0ItmAaiyALZ46YwAVhABfVgFo4yEAGMoaerXKsA9lADaIEaxggAuqPEhpkLQC9yOcvQAEAEzyr7TQ0A"
 			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4671,7 +4703,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "onsemi"
+		(property "Manufacturer" ""
 			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4682,7 +4714,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "MMSZ5245BT1G"
+		(property "Manufacturer Part Number" ""
 			(at 111.76 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -4702,7 +4734,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "D10")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -4719,7 +4751,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bceb6d01-db4c-4e64-a5b6-bed2a136aacd")
-		(property "Reference" "C50"
+		(property "Reference" "C29"
 			(at 117.602 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4741,7 +4773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 123.19 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4774,7 +4806,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-GRM21BR71A475KE51KCT-ND"
 			(at 123.19 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4785,7 +4817,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BR71A475KE51K/10694524?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRAHZYBWMKkAXQIAcAXKEAZRYCcBLAOwDmIAL4EATAAZYATgQhkkdNnxFSIWADpyAAgCtAMQbM2kEAFV%2BvFgHkUAWRxosAV245RBALTj5ini6qxJBkdARy9GIgXhDQCqiYuATBZLKSDCJRAGzyvAAm7DHpJuwgBCwAnkweZmUgAI6VpZlAA"
 			(at 123.19 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4827,7 +4859,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C50")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -4835,7 +4867,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 83.82 109.22 0)
+		(at 97.79 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4844,8 +4876,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c1ab0dbd-bad2-40f6-84d9-9e385ba2ebba")
-		(property "Reference" "#PWR014"
-			(at 83.82 114.3 0)
+		(property "Reference" "#PWR019"
+			(at 97.79 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4856,7 +4888,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 83.693 113.03 0)
+			(at 97.663 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4866,7 +4898,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 83.82 110.49 0)
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4877,7 +4909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 110.49 0)
+			(at 97.79 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4888,7 +4920,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 83.82 109.22 0)
+			(at 97.79 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4904,7 +4936,85 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "#PWR014")
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 129.54 73.66 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c43103ec-f5a3-4fdb-aa41-d700631207e2")
+		(property "Reference" "#FLG04"
+			(at 129.54 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 129.54 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 129.54 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b189cb36-1799-478b-ab2d-6daece9a15c4")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -4921,7 +5031,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c487099e-b4bf-4654-84ac-fcd503ba379d")
-		(property "Reference" "C46"
+		(property "Reference" "C25"
 			(at 23.622 173.736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4976,7 +5086,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-4948-1-ND"
 			(at 29.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -4987,7 +5097,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GCM1885C2A331JA16D/1765196?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJgBZ4CrzrKRHKAGAVnLZAHZ%2Bschz4AOcvzAQAugQAOAFyggAyooBOASwB2AcxABfAtQ61W0EMkjps%2BIqQoiABPIBiIOSCUqAqjq1FAHkUAFkcNCwAVw0cIwIAWmoEKyhNKPtiSDIuPlYZYxAEiEtrW1wCLLJzUQLC%2BEstABMVYtEFZUgQPkUAT3k4rr4ARz6VI0MgA"
 			(at 29.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5029,132 +5139,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 88.9 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c7090d30-640b-46e6-acc4-765ae2bc652f")
-		(property "Reference" "R22"
-			(at 91.44 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "665k"
-			(at 91.44 91.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf"
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small US symbol"
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" ""
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" ""
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 88.9 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "972cac8c-287d-4bc6-a4ff-9cd72a5f5886")
-		)
-		(pin "1"
-			(uuid "6ba9234a-592f-451e-84b8-181d4c6c4e5a")
-		)
-		(instances
-			(project "llc-prototype"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R22")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -5296,28 +5281,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
+		(fields_autoplaced yes)
 		(uuid "c9cd6a95-d99b-4ac6-9e2c-d9b26a622c95")
-		(property "Reference" "C53"
-			(at 174.244 91.694 0)
+		(property "Reference" "C32"
+			(at 172.72 91.4462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "2.2uF"
-			(at 174.752 94.234 0)
+		(property "Value" "4.7uF"
+			(at 172.72 93.9862 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5350,7 +5338,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-GRM21BZ71H475ME15KCT-ND"
 			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5361,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BZ71H475ME15K/13904866?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbRACYBmADgHYaQBdAgBwBcoQBlNgJwEsAdgHMQAXwLkADLACcCEO04BVQfzYB5FAFkcaLAFdeOEAQOcArQDFTIALZDOsAHS1xBALTkFySHwP4RKQgAKy28oxiEiAAbAr8ACacHmBStkqQILZsAJ4sJpm2AI65nOJiQA"
 			(at 170.18 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5403,7 +5391,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C53")
+					(reference "C32")
 					(unit 1)
 				)
 			)
@@ -5420,7 +5408,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d40a5653-ff68-4b95-9d9b-bd97ddf72747")
-		(property "Reference" "C51"
+		(property "Reference" "C30"
 			(at 124.968 76.454 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5430,7 +5418,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "4.7uF"
 			(at 125.222 79.248 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5440,7 +5428,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 129.54 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5473,7 +5461,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
+		(property "Digikey Part Number" "490-GRM21BZ71E475KE15LCT-ND"
 			(at 129.54 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5484,7 +5472,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BZ71E475KE15L/13904861?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwLUADLEoIQySOmz4ipELAB0dAAQBWgGJNWHSCACqg-mwDyKALI40WAK68c4ggFpq8xXxdVYkgychACOUYJEC8IaAVUTFwCYLJZKSYxaIA2eX4AE05YjJNOcJA2AE8WDzNygEcqsqygA"
 			(at 129.54 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5526,7 +5514,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C51")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -5543,7 +5531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d645e4f6-44b1-4253-8eb4-3085063891a5")
-		(property "Reference" "R24"
+		(property "Reference" "R37"
 			(at 104.14 174.752 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5565,7 +5553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 101.6 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -5651,7 +5639,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R24")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -5669,7 +5657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8c9c949-3557-4d8a-9cc6-b9b2fb778d1c")
-		(property "Reference" "U3"
+		(property "Reference" "U5"
 			(at 138.0333 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5813,7 +5801,133 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "U3")
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 102.87 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dc7a3ec4-2410-42fc-93e0-a5270d6b97f3")
+		(property "Reference" "R38"
+			(at 105.41 81.2799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2Meg"
+			(at 105.41 83.8199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" ""
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" ""
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 102.87 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "39d3a292-8877-4ac0-afd4-c567127a0931")
+		)
+		(pin "1"
+			(uuid "44f35108-1b9b-46f2-8660-783e9756ca16")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
+					(reference "R38")
 					(unit 1)
 				)
 			)
@@ -5830,7 +5944,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f343442a-33c0-45a6-91d0-fb78188d0700")
-		(property "Reference" "R18"
+		(property "Reference" "R35"
 			(at 73.66 162.052 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5841,7 +5955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "576k"
+		(property "Value" "499k"
 			(at 73.66 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5852,7 +5966,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 71.12 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -5938,7 +6052,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R18")
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -5946,7 +6060,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 83.82 102.87 0)
+		(at 97.79 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5955,8 +6069,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f4ae094b-9a53-484f-a94d-352b7007c9d8")
-		(property "Reference" "C48"
-			(at 78.232 101.346 0)
+		(property "Reference" "C28"
+			(at 92.202 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5967,7 +6081,7 @@
 			)
 		)
 		(property "Value" "10nF"
-			(at 76.962 104.648 0)
+			(at 90.932 104.648 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5978,7 +6092,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 83.82 102.87 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5989,7 +6103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 83.82 102.87 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6000,7 +6114,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 83.82 102.87 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6010,8 +6124,8 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" ""
-			(at 83.82 102.87 0)
+		(property "Digikey Part Number" "490-GRT1885C1E103JA02JCT-ND"
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6021,8 +6135,8 @@
 				)
 			)
 		)
-		(property "Digikey URL" ""
-			(at 83.82 102.87 0)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRT1885C1E103JA02J/13904823?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwJgAbAhDJI6bPiKkQAZhqwZBDWuqUQOygAZyawyDp0pa4xYAcaumAjMQ7TjwEjxBasdgDaDlUTFwCYkgyMGNY4wACFgAxJlYOSBAAVUF%2BNgB5FABZHDQsAFdeHF8QAFpqWXk%2BMuVIsnILA0YJWohg%2BUVwlSiQQLsu7plg-gATThqYiw8MizYATxYq5YIARzXOcTEgA"
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6033,7 +6147,7 @@
 			)
 		)
 		(property "Manufacturer" ""
-			(at 83.82 102.87 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6044,7 +6158,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" ""
-			(at 83.82 102.87 0)
+			(at 97.79 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6063,7 +6177,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "C48")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -6081,7 +6195,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff182842-7485-4a5a-80ba-b34c679f9222")
-		(property "Reference" "R28"
+		(property "Reference" "R42"
 			(at 172.72 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6092,7 +6206,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.2"
+		(property "Value" "1"
 			(at 172.72 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,7 +6217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+		(property "Footprint" ""
 			(at 170.18 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6189,7 +6303,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/c418867e-dc5c-4e54-b875-cab03a75b2d9"
-					(reference "R28")
+					(reference "R42")
 					(unit 1)
 				)
 			)

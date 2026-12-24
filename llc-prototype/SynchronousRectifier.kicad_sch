@@ -63,7 +63,7 @@
 				)
 			)
 			(property "Description" "Unpolarized capacitor, small symbol"
-				(at 0 0 0)
+				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -113,7 +113,7 @@
 						(xy -1.524 -0.508) (xy 1.524 -0.508)
 					)
 					(stroke
-						(width 0.3302)
+						(width 0.3048)
 						(type default)
 					)
 					(fill
@@ -800,7 +800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "197176c8-d6d1-430f-9014-dccb9f9c6341")
-		(property "Reference" "U4"
+		(property "Reference" "U6"
 			(at 152.0033 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -877,7 +877,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Texas Instruments"
+		(property "Manufacturer" ""
 			(at 149.86 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -888,7 +888,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "UCC24624DR"
+		(property "Manufacturer Part Number" ""
 			(at 149.86 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -926,7 +926,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/508479c0-2eea-4cd3-a684-6cd0511d58ed"
-					(reference "U4")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -943,7 +943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a4ac1f1-d53f-441e-a757-0df3f715f871")
-		(property "Reference" "C54"
+		(property "Reference" "C33"
 			(at 144.272 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -953,7 +953,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "4.7uF"
 			(at 145.034 83.058 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -963,7 +963,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 139.7 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -996,6 +996,28 @@
 				)
 			)
 		)
+		(property "Digikey Part Number" "490-GRM21BZ71E475KE15LCT-ND"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BZ71E475KE15L/13904861?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwLUADLEoIQySOmz4ipELAB0dAAQBWgGJNWHSCACqg-mwDyKALI40WAK68c4ggFpq8xXxdVYkgychACOUYJEC8IaAVUTFwCYLJZKSYxaIA2eX4AE05YjJNOcJA2AE8WDzNygEcqsqygA"
+			(at 139.7 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "34dd5942-fa25-4315-8dc2-60a8ac56b207")
 		)
@@ -1005,7 +1027,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/508479c0-2eea-4cd3-a684-6cd0511d58ed"
-					(reference "C54")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -1023,7 +1045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "76e4cab0-64c9-4292-b0ea-1cd463144237")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR024"
 			(at 139.7 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1083,7 +1105,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/508479c0-2eea-4cd3-a684-6cd0511d58ed"
-					(reference "#PWR018")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -1100,7 +1122,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "834b4edc-830d-4a1f-8f2f-e0423a996544")
-		(property "Reference" "C55"
+		(property "Reference" "C34"
 			(at 167.132 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1110,7 +1132,7 @@
 				)
 			)
 		)
-		(property "Value" "2.2uF"
+		(property "Value" "4.7uF"
 			(at 167.894 105.918 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1120,7 +1142,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 162.56 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -1153,6 +1175,28 @@
 				)
 			)
 		)
+		(property "Digikey Part Number" "490-GRM21BZ71E475KE15LCT-ND"
+			(at 162.56 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/murata-electronics/GRM21BZ71E475KE15L/13904861?s=N4IgjCBcpgLFoDGUBmBDANgZwKYBoQB7KAbXAFYBOAJlgHYQBdAgBwBcoQBlNgJwEsAdgHMQAXwLUADLEoIQySOmz4ipELAB0dAAQBWgGJNWHSCACqg-mwDyKALI40WAK68c4ggFpq8xXxdVYkgychACOUYJEC8IaAVUTFwCYLJZKSYxaIA2eX4AE05YjJNOcJA2AE8WDzNygEcqsqygA"
+			(at 162.56 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a247d4d4-c690-49d0-8d76-0bc0beb4e61a")
 		)
@@ -1162,7 +1206,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/508479c0-2eea-4cd3-a684-6cd0511d58ed"
-					(reference "C55")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -1180,7 +1224,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "872c7e3b-7344-484e-b804-c2841dbf9980")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR025"
 			(at 149.86 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1240,7 +1284,7 @@
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d/508479c0-2eea-4cd3-a684-6cd0511d58ed"
-					(reference "#PWR019")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
