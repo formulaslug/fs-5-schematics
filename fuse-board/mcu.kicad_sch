@@ -4818,16 +4818,6 @@
 		)
 		(uuid "cb96be8d-3e5e-4385-9bd9-8df151981c86")
 	)
-	(text "make every single unused pin a test point"
-		(exclude_from_sim no)
-		(at 87.122 190.754 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "dbf37662-daef-4a04-9dd4-2942a4f98e73")
-	)
 	(junction
 		(at 116.84 26.67)
 		(diameter 0)
@@ -5081,8 +5071,32 @@
 		(uuid "fa37e04d-219f-465a-80a3-4d1c4b8f1c94")
 	)
 	(no_connect
+		(at 119.38 119.38)
+		(uuid "0a782018-413e-4db3-a820-d8ab2eee6c28")
+	)
+	(no_connect
+		(at 119.38 81.28)
+		(uuid "12c4f868-5623-4dd8-94a9-d8c9cedd4d66")
+	)
+	(no_connect
+		(at 119.38 101.6)
+		(uuid "1cf29754-36b5-4e3b-a15c-2d77b98485f2")
+	)
+	(no_connect
 		(at 55.88 129.54)
 		(uuid "21a38100-7ee6-4f89-ba01-7bfe772191d3")
+	)
+	(no_connect
+		(at 119.38 88.9)
+		(uuid "2919cfdf-b71e-4729-815e-20988905fcac")
+	)
+	(no_connect
+		(at 119.38 86.36)
+		(uuid "302951a3-c387-43ff-a11b-e97d6d912e61")
+	)
+	(no_connect
+		(at 83.82 116.84)
+		(uuid "32333be9-3ba5-456b-aca1-1f61fec38913")
 	)
 	(no_connect
 		(at 55.88 139.7)
@@ -5093,8 +5107,32 @@
 		(uuid "659de582-4b74-45e7-b441-fb9cd53e1cbd")
 	)
 	(no_connect
+		(at 119.38 116.84)
+		(uuid "6adc04c5-28b0-433d-a4e8-c307c8fa1ca7")
+	)
+	(no_connect
 		(at 43.18 139.7)
 		(uuid "73cecfac-7a49-418d-ad30-f6d67498c335")
+	)
+	(no_connect
+		(at 83.82 119.38)
+		(uuid "943a7b1a-7bb6-4d05-9fe0-cd18002ab4da")
+	)
+	(no_connect
+		(at 83.82 81.28)
+		(uuid "a4b63a68-03e4-4449-b731-dd934dd5e241")
+	)
+	(no_connect
+		(at 83.82 121.92)
+		(uuid "b37f9abc-9df2-467d-8833-84193ce9d4d8")
+	)
+	(no_connect
+		(at 83.82 124.46)
+		(uuid "b76e2b94-7fbf-46c9-98c2-ced01a8f3d94")
+	)
+	(no_connect
+		(at 119.38 129.54)
+		(uuid "c8c4c5ec-aa8b-4846-b1a7-c89da93c424c")
 	)
 	(wire
 		(pts
@@ -6318,16 +6356,6 @@
 	)
 	(wire
 		(pts
-			(xy 1.3462 100.4062) (xy 2.6162 100.4062)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0375996-325c-4520-98e3-c9426e7e15bb")
-	)
-	(wire
-		(pts
 			(xy 27.94 78.74) (xy 38.1 78.74)
 		)
 		(stroke
@@ -6435,6 +6463,16 @@
 			(type default)
 		)
 		(uuid "e23a0ea3-eb79-4479-b6a9-0247d21423e3")
+	)
+	(wire
+		(pts
+			(xy 119.38 73.66) (xy 120.65 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2f5cafe-7570-43cf-9ad7-a5a94d8ded07")
 	)
 	(wire
 		(pts
@@ -6645,16 +6683,6 @@
 			(type default)
 		)
 		(uuid "fad44b1b-4225-4744-8f03-98d0e848d466")
-	)
-	(wire
-		(pts
-			(xy 1.3462 102.9462) (xy 2.6162 102.9462)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbe270c7-08da-4aab-9ea9-09604f8b8533")
 	)
 	(wire
 		(pts
@@ -7153,6 +7181,17 @@
 			(justify right)
 		)
 		(uuid "1613f90e-b572-4313-8f46-578736f1b826")
+	)
+	(hierarchical_label "TS_ACTIVATION"
+		(shape input)
+		(at 120.65 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "19248941-a970-478c-89e9-799469437229")
 	)
 	(hierarchical_label "VCU_EN"
 		(shape output)
