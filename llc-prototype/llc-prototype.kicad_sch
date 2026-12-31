@@ -4469,7 +4469,7 @@
 		)
 		(uuid "11581456-d115-423b-92e0-1499e4e2f666")
 	)
-	(text "12:3"
+	(text "12:3:3"
 		(exclude_from_sim no)
 		(at 228.092 106.426 0)
 		(effects
@@ -4488,6 +4488,16 @@
 			)
 		)
 		(uuid "15e61651-1347-4d56-b893-81111917c78e")
+	)
+	(text "Green?\n"
+		(exclude_from_sim no)
+		(at 201.676 44.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "18b728d0-dffd-43e4-b66a-f63dd5308e8d")
 	)
 	(text "Lr = 1.1uH\nLm = 6uH\n"
 		(exclude_from_sim no)
@@ -4589,6 +4599,17 @@
 		)
 		(uuid "5675daef-cdc0-4084-87b5-d5970d11cb33")
 	)
+	(text "How to precharge output caps...?\nStrat 1:\nSwitch between battery and DCDC output. After soft start is complete turn switch on.\nStrat 2:\nPrecharge DCDC output prior to turning on DCDC"
+		(exclude_from_sim no)
+		(at 333.502 76.708 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5fca93f7-f3fa-43ba-9a98-2f72f28dd824")
+	)
 	(text "~4.8A per cap, rated at 6.2A"
 		(exclude_from_sim no)
 		(at 350.012 113.03 0)
@@ -4598,6 +4619,16 @@
 			)
 		)
 		(uuid "6c4988c3-e6f7-4f0f-a853-340ded94902b")
+	)
+	(text "18V Zener Gate Proection"
+		(exclude_from_sim no)
+		(at 286.766 146.558 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6f73cafb-f6c5-485d-a630-5344411cb5e3")
 	)
 	(text "Check ESR and Power Dissipation"
 		(exclude_from_sim no)
@@ -4728,22 +4759,10 @@
 		(uuid "0ca8f28f-cc61-47e1-b48c-9be753915e30")
 	)
 	(junction
-		(at 326.39 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0cd5cf52-ee3e-403f-92cd-2a7ea93df44c")
-	)
-	(junction
 		(at 144.78 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e9bb2bd-3d9a-430e-97f0-4b95384b5bf5")
-	)
-	(junction
-		(at 171.45 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "11510663-db9c-45c0-9628-f4862023ce37")
 	)
 	(junction
 		(at 162.56 123.19)
@@ -4762,6 +4781,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "14cf5e4c-afa2-4587-9bac-019d7f2e181a")
+	)
+	(junction
+		(at 171.45 123.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21a3030c-d8bc-4889-a378-c0f4efbd220c")
+	)
+	(junction
+		(at 326.39 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "244db122-a7ed-434a-8389-0d070246fdd1")
 	)
 	(junction
 		(at 256.54 209.55)
@@ -4786,12 +4817,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41533e66-eaed-4b57-b923-3b9b56e6320e")
-	)
-	(junction
-		(at 171.45 123.19)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "41c2cec1-d6f4-400b-a85b-d804e1e8c565")
 	)
 	(junction
 		(at 73.66 130.81)
@@ -4848,12 +4873,6 @@
 		(uuid "6a61af67-092f-4b76-94a0-ee8f8804c7f9")
 	)
 	(junction
-		(at 262.89 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6a62f903-7c8f-4ae4-b796-18a055d8ba95")
-	)
-	(junction
 		(at 162.56 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4870,6 +4889,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "70bf4a97-9ce3-426c-947c-8241a63f89e8")
+	)
+	(junction
+		(at 171.45 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72e81eee-c4f0-4290-acda-472ec76b1bcf")
+	)
+	(junction
+		(at 262.89 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74912880-e516-4da9-bd89-2b9ccf3a8c3e")
 	)
 	(junction
 		(at 214.63 81.28)
@@ -5139,6 +5170,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 130.81) (xy 184.15 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12c4e1b6-595f-46eb-82ac-38562d81ed7f")
+	)
+	(wire
+		(pts
 			(xy 234.95 198.12) (xy 234.95 209.55)
 		)
 		(stroke
@@ -5279,16 +5320,6 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 123.19) (xy 176.53 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2721e568-5b4b-4ae0-a852-b3a182083bdc")
-	)
-	(wire
-		(pts
 			(xy 256.54 209.55) (xy 256.54 215.9)
 		)
 		(stroke
@@ -5299,7 +5330,7 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 148.59) (xy 270.51 148.59)
+			(xy 257.81 148.59) (xy 262.89 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5429,6 +5460,16 @@
 	)
 	(wire
 		(pts
+			(xy 262.89 148.59) (xy 270.51 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ec59445-5856-4207-91e1-1fe02d4f1e73")
+	)
+	(wire
+		(pts
 			(xy 195.58 81.28) (xy 198.12 81.28)
 		)
 		(stroke
@@ -5516,16 +5557,6 @@
 			(type default)
 		)
 		(uuid "4531543c-58f9-453d-8338-cf63fa4ff9da")
-	)
-	(wire
-		(pts
-			(xy 326.39 148.59) (xy 334.01 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46bf1b9d-8b8f-44c9-931f-2b796c8111e9")
 	)
 	(wire
 		(pts
@@ -5689,6 +5720,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 123.19) (xy 176.53 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65547d56-f8c1-4877-9779-3b21e83111cf")
+	)
+	(wire
+		(pts
 			(xy 234.95 181.61) (xy 234.95 186.69)
 		)
 		(stroke
@@ -5696,6 +5737,16 @@
 			(type default)
 		)
 		(uuid "65cab072-77ef-4eea-a4d9-03fbaf322241")
+	)
+	(wire
+		(pts
+			(xy 326.39 148.59) (xy 334.01 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69e2f1d6-b9e5-4ef1-86ae-8f07c61df166")
 	)
 	(wire
 		(pts
@@ -6446,16 +6497,6 @@
 			(type default)
 		)
 		(uuid "d726b28c-711c-4fd2-a826-fac6dfd80d17")
-	)
-	(wire
-		(pts
-			(xy 171.45 130.81) (xy 184.15 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7973884-3837-47e9-9f58-b5bbd15fcaa4")
 	)
 	(wire
 		(pts
@@ -8387,6 +8428,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 171.45 127 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "297eeccf-9d1c-49cc-8d3e-1ed0bef279b5")
+		(property "Reference" "D5"
+			(at 173.99 125.7299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18V"
+			(at 173.99 128.2699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "3SMAJ5931B-TPMSCT-ND"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/3SMAJ5931B-TP/1793177?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2uABwAEAaiALrEAOALlCAKoB2AlmwDy6ALL5MuAK4AnfCAC%2BxALRxkINJDbTJRUhRABWEMRhN55oA"
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 171.45 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "be8abe06-4663-4904-aa67-fae97c79362f")
+		)
+		(pin "1"
+			(uuid "5a7844b0-2551-478c-8839-ce2f439ddc9c")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 369.57 120.65 0)
 		(unit 1)
@@ -8672,6 +8839,88 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 349.25 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "30546da4-33e7-4a5b-b963-241707901cba")
+		(property "Reference" "R45"
+			(at 351.79 91.4399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R_Small_US"
+			(at 351.79 93.9799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 349.25 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "185d53d0-c9d8-432e-bc16-53f104d9623d")
+		)
+		(pin "2"
+			(uuid "197a32c4-f942-44e9-a979-d84fea5fb484")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "R45")
 					(unit 1)
 				)
 			)
@@ -9347,7 +9596,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1 x10"
+		(property "Value" "0.1uF x10"
 			(at 196.85 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9570,6 +9819,88 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 378.46 93.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "506ba7e9-ce26-4a0a-8498-3e368cd58649")
+		(property "Reference" "R46"
+			(at 381 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R_Small_US"
+			(at 381 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 378.46 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 378.46 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32c251b0-1494-4475-9749-31cba52333b8")
+		)
+		(pin "2"
+			(uuid "9fce0c38-d875-45d7-afc3-90c5ab7a3dae")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "R46")
 					(unit 1)
 				)
 			)
@@ -9842,132 +10173,6 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Zener")
-		(at 171.45 127 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5c18d1e3-c8fa-47cd-a9d4-624f1ad7881f")
-		(property "Reference" "D5"
-			(at 173.99 125.7299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "20V"
-			(at 173.99 128.2699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" "SMAZ20-FDICT-ND"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/diodes-incorporated/SMAZ20-13-F/755463?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2iIgAQBqIxcArHSALrEAOALlCAKoA7AJbcA8ugCy%2BTLgCuAJ3wgAvsQC0MZCDSRuCuUVIVwDEAGZ2akOrjbd%2Bw8TKRKW4kysqVQA"
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 171.45 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9aeb4efb-3e19-429f-a7d7-ba8e73d51a86")
-		)
-		(pin "1"
-			(uuid "96017efa-c9ed-4765-ab5d-a18ae284431f")
-		)
-		(instances
-			(project "llc-prototype"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -10677,132 +10882,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Zener")
-		(at 326.39 144.78 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "68dc5c2d-5b9d-4dcf-b78a-1a66f9fd5f59")
-		(property "Reference" "D10"
-			(at 328.93 143.5099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "20V"
-			(at 328.93 146.0499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Zener diode"
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey Part Number" "SMAZ20-FDICT-ND"
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/diodes-incorporated/SMAZ20-13-F/755463?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2iIgAQBqIxcArHSALrEAOALlCAKoA7AJbcA8ugCy%2BTLgCuAJ3wgAvsQC0MZCDSRuCuUVIVwDEAGZ2akOrjbd%2Bw8TKRKW4kysqVQA"
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 326.39 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c59116e3-6bea-4936-85c8-ffa27bf1f706")
-		)
-		(pin "1"
-			(uuid "e6394c74-5705-497b-8377-72cf251e830a")
-		)
-		(instances
-			(project "llc-prototype"
-				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "D10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 196.85 130.81 90)
 		(unit 1)
@@ -10923,6 +11002,88 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 212.09 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f496244-9a04-44c4-94c4-b05b12ccfee8")
+		(property "Reference" "R43"
+			(at 214.63 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R_Small_US"
+			(at 214.63 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 212.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 212.09 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "571642ea-cc6a-42f0-973e-bdae7101c154")
+		)
+		(pin "2"
+			(uuid "e51b52fe-f0e4-43e8-ad2c-8cca1c1c1a62")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "R43")
 					(unit 1)
 				)
 			)
@@ -11524,6 +11685,88 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
+		(at 182.88 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77e04112-d8df-4e48-8d73-bafb211df475")
+		(property "Reference" "R44"
+			(at 185.42 52.0699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "R_Small_US"
+			(at 185.42 54.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 182.88 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small US symbol"
+			(at 182.88 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc463702-83b8-4326-95cb-f63922e503f7")
+		)
+		(pin "2"
+			(uuid "701b92b6-e9a9-49ec-893b-c7360e42901e")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "R44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
 		(at 237.49 189.23 0)
 		(unit 1)
 		(body_style 1)
@@ -11844,6 +12087,132 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 262.89 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bfb0008-c3e7-4165-956f-76cd159e6d7d")
+		(property "Reference" "D8"
+			(at 265.43 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18V"
+			(at 265.43 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "3SMAJ5931B-TPMSCT-ND"
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/3SMAJ5931B-TP/1793177?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2uABwAEAaiALrEAOALlCAKoB2AlmwDy6ALL5MuAK4AnfCAC%2BxALRxkINJDbTJRUhRABWEMRhN55oA"
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 262.89 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "459d4b93-79df-4e15-b04f-ecd3d4ff4cbd")
+		)
+		(pin "1"
+			(uuid "1ecb5fb2-368c-4f91-9324-a04b8deec217")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -12607,7 +12976,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "20V"
+		(property "Value" "18V"
 			(at 173.99 113.0299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12651,7 +13020,7 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "SMAZ20-FDICT-ND"
+		(property "Digikey Part Number" "3SMAJ5931B-TPMSCT-ND"
 			(at 171.45 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12662,7 +13031,7 @@
 				)
 			)
 		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/diodes-incorporated/SMAZ20-13-F/755463?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2iIgAQBqIxcArHSALrEAOALlCAKoA7AJbcA8ugCy%2BTLgCuAJ3wgAvsQC0MZCDSRuCuUVIVwDEAGZ2akOrjbd%2Bw8TKRKW4kysqVQA"
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/3SMAJ5931B-TP/1793177?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2uABwAEAaiALrEAOALlCAKoB2AlmwDy6ALL5MuAK4AnfCAC%2BxALRxkINJDbTJRUhRABWEMRhN55oA"
 			(at 171.45 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13310,6 +13679,132 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D_Zener")
+		(at 326.39 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9b766670-92ca-4160-82aa-8229aeef7b9f")
+		(property "Reference" "D10"
+			(at 328.93 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "18V"
+			(at 328.93 146.0499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey Part Number" "3SMAJ5931B-TPMSCT-ND"
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey URL" "https://www.digikey.com/en/products/detail/mcc-micro-commercial-components/3SMAJ5931B-TP/1793177?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2uABwAEAaiALrEAOALlCAKoB2AlmwDy6ALL5MuAK4AnfCAC%2BxALRxkINJDbTJRUhRABWEMRhN55oA"
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" ""
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" ""
+			(at 326.39 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "64e2950b-fb3e-48f5-b593-3160ac8dfa51")
+		)
+		(pin "1"
+			(uuid "2f5bd0c9-9a6c-4aab-8f01-d5e05520084a")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 196.85 130.81 90)
 		(unit 1)
@@ -13746,6 +14241,97 @@
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 203.2 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0651d5b-9685-4bf4-baa2-d399213bd5c0")
+		(property "Reference" "D15"
+			(at 201.6125 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 201.6125 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a76f6259-4d33-4236-b7da-d2ace19d7c35")
+		)
+		(pin "1"
+			(uuid "0bfecf3f-4912-4ba1-8a61-af47238268bd")
+		)
+		(instances
+			(project "llc-prototype"
+				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -14571,8 +15157,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Zener")
-		(at 262.89 144.78 270)
+		(lib_id "Device:LED")
+		(at 369.57 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14581,31 +15167,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "cc337fec-24f9-46be-bd92-b777e1c112c0")
-		(property "Reference" "D8"
-			(at 265.43 143.5099 90)
+		(uuid "d128fdfe-7643-4fca-89a7-706d76b591d3")
+		(property "Reference" "D16"
+			(at 367.9825 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "20V"
-			(at 265.43 146.0499 90)
+		(property "Value" "LED"
+			(at 367.9825 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA_Handsoldering"
-			(at 262.89 144.78 0)
+		(property "Footprint" ""
+			(at 369.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14616,7 +15200,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 144.78 0)
+			(at 369.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14626,8 +15210,8 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
-			(at 262.89 144.78 0)
+		(property "Description" "Light emitting diode"
+			(at 369.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14637,41 +15221,8 @@
 				)
 			)
 		)
-		(property "Digikey Part Number" "SMAZ20-FDICT-ND"
-			(at 262.89 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey URL" "https://www.digikey.com/en/products/detail/diodes-incorporated/SMAZ20-13-F/755463?s=N4IgjCBcoJwEwAYqgMZQGYEMA2BnApgDQgD2UA2iIgAQBqIxcArHSALrEAOALlCAKoA7AJbcA8ugCy%2BTLgCuAJ3wgAvsQC0MZCDSRuCuUVIVwDEAGZ2akOrjbd%2Bw8TKRKW4kysqVQA"
-			(at 262.89 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" ""
-			(at 262.89 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" ""
-			(at 262.89 144.78 0)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 369.57 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14682,15 +15233,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "ae2fc8d7-2a01-4cd1-954c-c71bb06e8b80")
+			(uuid "8d3c23e4-8377-401a-aed6-9e2a51a61edf")
 		)
 		(pin "1"
-			(uuid "b1f501bd-4f90-4592-a9af-71e6986d2390")
+			(uuid "c46a7780-518a-4afb-bd2a-5257eb0507bb")
 		)
 		(instances
 			(project "llc-prototype"
 				(path "/e994741c-7c7d-4124-9d00-43b883baa61d"
-					(reference "D8")
+					(reference "D16")
 					(unit 1)
 				)
 			)
