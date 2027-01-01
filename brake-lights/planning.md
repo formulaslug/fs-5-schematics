@@ -39,3 +39,5 @@ Only value I didn't know how to calculate, got an estimate while researching and
 For a 12V line, they recommended 10k - 100k ohm, so I'll go in the middle and pick 50k ohm.
 
 ao3400 - alt p-type
+  - turns out this is an n-type, but the actual ideal alternate seems to be the AO3401A
+  - 4A, 30V should be significantly more than necessary providing the necessary buffer to prevent overheating
