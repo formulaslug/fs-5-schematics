@@ -30,10 +30,12 @@ From work done on paper:
 13.8V/2.2V ~= 6 LEDs per set
 V(set) = 6*2.2V = 13.2V
 R(set) = 13.2V/0.15A = 88ohm ~= 100ohm resistor on each set
-2A (goal current draw) => 2A/0.15A = 12 LED sets
+2A (goal current draw) => 2A/0.15A ~= 12 LED sets, actual is 13.33 sets
 
 4 lines of 3 sets each, 72 LEDs total
 
 Pull up resistor:
 Only value I didn't know how to calculate, got an estimate while researching and found this site: https://techweb.rohm.com/product/transistors-diodes/transistors/27412/
 For a 12V line, they recommended 10k - 100k ohm, so I'll go in the middle and pick 50k ohm.
+
+ao3400 - alt p-type
