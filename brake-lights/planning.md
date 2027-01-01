@@ -41,3 +41,6 @@ For a 12V line, they recommended 10k - 100k ohm, so I'll go in the middle and pi
 ao3400 - alt p-type
   - turns out this is an n-type, but the actual ideal alternate seems to be the AO3401A
   - 4A, 30V should be significantly more than necessary providing the necessary buffer to prevent overheating
+
+RC0603FR-07100RL - 100ohm resistor
+ERJ-2RKF4992X - 50kohm resistor
